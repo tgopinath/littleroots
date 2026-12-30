@@ -1,0 +1,3 @@
+tags:
+  screenshots:
+    skip: "Design-review renders. Run: LR_SHOTS=/some/folder flutter test test/screenshots --run-skipped"

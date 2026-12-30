@@ -1,0 +1,2306 @@
+{
+ "schemaVersion": 1,
+ "guides": [
+  {
+   "id": "pour_cups",
+   "category": "kitchen",
+   "title": {
+    "en": "Pour between two cups",
+    "ta": "இரண்டு கோப்பைகளில் ஊற்று",
+    "hi": "दो प्यालों में डालो"
+   },
+   "ages": "2-4",
+   "materials": [
+    "two light cups",
+    "a little water",
+    "a tray",
+    "a cloth"
+   ],
+   "prepare": "Fill one cup a third full. Put the cloth on the tray.",
+   "demonstrate": "Pour slowly, stop, and wipe the last drop without speaking.",
+   "explore": "Let the child pour back and forth as long as they like.",
+   "safety": "Use cups that do not break. Wipe wet floors at once.",
+   "supervision": "T",
+   "objective": "Control a slow pour",
+   "followUp": "water_plant_home",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "spoon_rice",
+   "category": "kitchen",
+   "title": {
+    "en": "Spoon rice from bowl to bowl",
+    "ta": "கரண்டியால் அரிசி மாற்று",
+    "hi": "चम्मच से चावल डालो"
+   },
+   "ages": "2-4",
+   "materials": [
+    "two bowls",
+    "dry rice",
+    "a spoon",
+    "a tray"
+   ],
+   "prepare": "Half fill the left bowl.",
+   "demonstrate": "Move three spoonfuls from left to right.",
+   "explore": "The child empties the bowl, then turns the tray and begins again.",
+   "safety": "Grains can be a choking or nose hazard. Stay close and count them away afterwards.",
+   "supervision": "T",
+   "objective": "Steady hand and wrist",
+   "followUp": "tongs_cotton",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "tongs_cotton",
+   "category": "kitchen",
+   "title": {
+    "en": "Move cotton balls with tongs",
+    "ta": "இடுக்கியால் பஞ்சு மாற்று",
+    "hi": "चिमटे से रुई उठाओ"
+   },
+   "ages": "2-4",
+   "materials": [
+    "kitchen tongs",
+    "six cotton balls",
+    "an egg tray"
+   ],
+   "prepare": "Put the cotton in a bowl beside the egg tray.",
+   "demonstrate": "Open, close, lift and let go, once.",
+   "explore": "One in each hollow. Then back again.",
+   "safety": "Use blunt tongs.",
+   "supervision": "N",
+   "objective": "Hand strength and one-to-one placing",
+   "followUp": "spoon_rice",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "sort_fruit_home",
+   "category": "kitchen",
+   "title": {
+    "en": "Sort the fruit bowl",
+    "ta": "பழங்களைப் பிரி",
+    "hi": "फलों को छाँटो"
+   },
+   "ages": "2-4",
+   "materials": [
+    "mixed fruit from the kitchen",
+    "two bowls"
+   ],
+   "prepare": "Put all the fruit on a cloth.",
+   "demonstrate": "Hold two fruits side by side and look.",
+   "explore": "The child decides the groups: kind, colour or size.",
+   "safety": "Keep small fruit such as grapes away from under-fours.",
+   "supervision": "N",
+   "objective": "Group by a chosen quality",
+   "followUp": "fruit_taste",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "veg_market",
+   "category": "kitchen",
+   "title": {
+    "en": "A visit to the vegetable shop",
+    "ta": "காய்கறிக் கடைக்குப் போ",
+    "hi": "सब्ज़ी की दुकान चलो"
+   },
+   "ages": "3-8",
+   "materials": [
+    "a bag",
+    "a short list drawn as pictures"
+   ],
+   "prepare": "Draw three vegetables on paper.",
+   "demonstrate": "Find the first one together.",
+   "explore": "The child finds the rest, asks for them and carries the bag.",
+   "safety": "Hold hands near traffic.",
+   "supervision": "T",
+   "objective": "Real words for real things",
+   "followUp": "wash_fruit_home",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "socks_home",
+   "category": "home",
+   "title": {
+    "en": "Match the clean socks",
+    "ta": "காலுறைகளை ஜோடி சேர்",
+    "hi": "मोज़ों की जोड़ी बनाओ"
+   },
+   "ages": "2-6",
+   "materials": [
+    "clean socks from the wash"
+   ],
+   "prepare": "Spread five pairs on the bed.",
+   "demonstrate": "Find one pair and fold it.",
+   "explore": "The child finds the others. An odd sock is a puzzle, not a mistake.",
+   "safety": "None beyond usual care.",
+   "supervision": "A",
+   "objective": "Compare and pair",
+   "followUp": "laundry_help",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "lay_clothes",
+   "category": "home",
+   "title": {
+    "en": "Lay out tomorrow's clothes",
+    "ta": "நாளைய உடையை எடுத்து வை",
+    "hi": "कल के कपड़े निकालो"
+   },
+   "ages": "3-6",
+   "materials": [
+    "the child's own clothes"
+   ],
+   "prepare": "Offer two choices for each piece.",
+   "demonstrate": "Look at the sky together and talk about the weather.",
+   "explore": "The child chooses and lays them in dressing order.",
+   "safety": "None beyond usual care.",
+   "supervision": "A",
+   "objective": "Plan and choose",
+   "followUp": "dress_self",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "dress_self",
+   "category": "home",
+   "title": {
+    "en": "Dress with buttons and zips",
+    "ta": "பொத்தான், ஜிப் போடு",
+    "hi": "बटन और ज़िप लगाओ"
+   },
+   "ages": "2-6",
+   "materials": [
+    "a shirt with large buttons",
+    "a jacket with a zip"
+   ],
+   "prepare": "Lay the shirt flat on a table first.",
+   "demonstrate": "Do one button very slowly, with empty hands before and after.",
+   "explore": "The child tries on the table, then on their body. Leave plenty of time.",
+   "safety": "Watch fingers and skin near zips.",
+   "supervision": "N",
+   "objective": "The real hand skill behind the screen activity",
+   "followUp": "lay_clothes",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "spoons_by_size",
+   "category": "practical_maths",
+   "title": {
+    "en": "Arrange spoons by size",
+    "ta": "கரண்டிகளை அளவில் அடுக்கு",
+    "hi": "चम्मच आकार से लगाओ"
+   },
+   "ages": "2-4",
+   "materials": [
+    "five spoons of different sizes"
+   ],
+   "prepare": "Put them in a basket.",
+   "demonstrate": "Lay the largest at the left.",
+   "explore": "The child continues to the smallest.",
+   "safety": "No sharp tools in the drawer.",
+   "supervision": "A",
+   "objective": "Order by size",
+   "followUp": "five_leaves",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "set_table_home",
+   "category": "home",
+   "title": {
+    "en": "Help set the table",
+    "ta": "சாப்பாட்டு மேசை அமை",
+    "hi": "मेज़ लगाने में मदद"
+   },
+   "ages": "3-8",
+   "materials": [
+    "plates",
+    "spoons",
+    "cups",
+    "a paper mat with outlines"
+   ],
+   "prepare": "Draw round a plate, spoon and cup on paper.",
+   "demonstrate": "Lay one place on the outline.",
+   "explore": "The child lays a place for each person.",
+   "safety": "Use unbreakable plates at first.",
+   "supervision": "N",
+   "objective": "Order, counting and belonging",
+   "followUp": "table_places",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "wash_hands_song",
+   "category": "home",
+   "title": {
+    "en": "Wash hands with a slow song",
+    "ta": "பாடிக்கொண்டே கை கழுவு",
+    "hi": "गाना गाते हाथ धोओ"
+   },
+   "ages": "2-6",
+   "materials": [
+    "soap",
+    "water",
+    "a towel",
+    "a step stool"
+   ],
+   "prepare": "Make soap and towel reachable.",
+   "demonstrate": "Wash your own hands slowly, naming each step.",
+   "explore": "Sing for about twenty seconds while rubbing.",
+   "safety": "Check the water is not hot. Dry the floor.",
+   "supervision": "N",
+   "objective": "Independent hygiene",
+   "followUp": "brush_together",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "brush_together",
+   "category": "home",
+   "title": {
+    "en": "Brush teeth side by side",
+    "ta": "சேர்ந்து பல் துலக்கு",
+    "hi": "साथ में दाँत साफ़ करो"
+   },
+   "ages": "2-8",
+   "materials": [
+    "two toothbrushes",
+    "toothpaste",
+    "a mirror"
+   ],
+   "prepare": "Stand together at the mirror.",
+   "demonstrate": "Brush a few teeth slowly.",
+   "explore": "The child brushes, then you finish the places that are hard to reach.",
+   "safety": "Use the amount of paste your dentist advises. No running with a brush.",
+   "supervision": "T",
+   "objective": "Daily self-care",
+   "followUp": "wash_hands_song",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "wash_fruit_home",
+   "category": "kitchen",
+   "title": {
+    "en": "Wash fruit for the family",
+    "ta": "வீட்டிற்குப் பழம் கழுவு",
+    "hi": "सबके लिए फल धोओ"
+   },
+   "ages": "2-6",
+   "materials": [
+    "a bowl of water",
+    "fruit",
+    "a cloth"
+   ],
+   "prepare": "Half fill the bowl.",
+   "demonstrate": "Rub one fruit and dry it.",
+   "explore": "The child washes the rest and sets them out.",
+   "safety": "Stay beside any bowl of water.",
+   "supervision": "T",
+   "objective": "Useful work for others",
+   "followUp": "fruit_taste",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "water_plant_home",
+   "category": "gardening",
+   "title": {
+    "en": "Water a plant",
+    "ta": "செடிக்குத் தண்ணீர் ஊற்று",
+    "hi": "पौधे को पानी दो"
+   },
+   "ages": "2-6",
+   "materials": [
+    "a small can or cup",
+    "a plant"
+   ],
+   "prepare": "Fill the can a little.",
+   "demonstrate": "Touch the soil. If it is dry, pour slowly at the root.",
+   "explore": "Let the child check and water each day or two.",
+   "safety": "Wipe spills. Know which house plants are poisonous.",
+   "supervision": "N",
+   "objective": "Care for a living thing",
+   "followUp": "sow_methi",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "sow_methi",
+   "category": "gardening",
+   "title": {
+    "en": "Sow fenugreek seeds",
+    "ta": "வெந்தயம் விதை",
+    "hi": "मेथी बोओ"
+   },
+   "ages": "3-8",
+   "materials": [
+    "a tray or pot",
+    "soil",
+    "fenugreek seeds",
+    "water"
+   ],
+   "prepare": "Soak the seeds overnight.",
+   "demonstrate": "Scatter a pinch and cover lightly.",
+   "explore": "Look every day. Green shoots often show in three or four days.",
+   "safety": "Wash hands after soil. Keep seeds out of noses and ears.",
+   "supervision": "N",
+   "objective": "See a seed become a plant",
+   "followUp": "water_plant_home",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "sweep_corner",
+   "category": "home",
+   "title": {
+    "en": "Sweep one corner",
+    "ta": "ஒரு மூலையைப் பெருக்கு",
+    "hi": "एक कोना बुहारो"
+   },
+   "ages": "2-6",
+   "materials": [
+    "a child-sized broom",
+    "a dustpan"
+   ],
+   "prepare": "Mark a small square with chalk.",
+   "demonstrate": "Sweep crumbs into the square.",
+   "explore": "The child sweeps and empties the pan.",
+   "safety": "Avoid dust near a child with asthma.",
+   "supervision": "A",
+   "objective": "Whole-body movement with a purpose",
+   "followUp": "wipe_table_home",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "wipe_table_home",
+   "category": "home",
+   "title": {
+    "en": "Wipe the table",
+    "ta": "மேசையைத் துடை",
+    "hi": "मेज़ पोंछो"
+   },
+   "ages": "2-6",
+   "materials": [
+    "a damp cloth"
+   ],
+   "prepare": "Wring the cloth together.",
+   "demonstrate": "Wipe left to right, top to bottom.",
+   "explore": "The child wipes after a meal.",
+   "safety": "Use water only, no cleaning liquids.",
+   "supervision": "A",
+   "objective": "Finish a job by looking",
+   "followUp": "sweep_corner",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "tidy_shelf",
+   "category": "home",
+   "title": {
+    "en": "Put one shelf in order",
+    "ta": "ஓர் அலமாரியை அடுக்கு",
+    "hi": "एक ताक सजाओ"
+   },
+   "ages": "3-8",
+   "materials": [
+    "one low shelf",
+    "its books or toys"
+   ],
+   "prepare": "Choose one shelf only.",
+   "demonstrate": "Stand two books by height.",
+   "explore": "The child decides an order that makes sense to them.",
+   "safety": "Heavy things stay low.",
+   "supervision": "A",
+   "objective": "Care of the room",
+   "followUp": "home_places",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "laundry_help",
+   "category": "home",
+   "title": {
+    "en": "Help with the washing",
+    "ta": "துணி துவைக்க உதவு",
+    "hi": "कपड़े धोने में मदद"
+   },
+   "ages": "3-8",
+   "materials": [
+    "clothes to wash",
+    "two baskets"
+   ],
+   "prepare": "Put the baskets side by side.",
+   "demonstrate": "Place one light and one dark piece.",
+   "explore": "The child sorts the rest and hands you pegs later.",
+   "safety": "Keep detergent and the machine out of reach.",
+   "supervision": "N",
+   "objective": "A real family job",
+   "followUp": "socks_home",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "pack_own_bag",
+   "category": "home",
+   "title": {
+    "en": "Pack your own bag",
+    "ta": "உன் பையை நீயே அடுக்கு",
+    "hi": "अपना बस्ता खुद लगाओ"
+   },
+   "ages": "4-8",
+   "materials": [
+    "the bag",
+    "tomorrow's things"
+   ],
+   "prepare": "Make a picture list together.",
+   "demonstrate": "Tick the first thing.",
+   "explore": "The child packs and checks the list.",
+   "safety": "A light bag protects the back.",
+   "supervision": "A",
+   "objective": "Plan ahead",
+   "followUp": "lay_clothes",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "home_places",
+   "category": "home",
+   "title": {
+    "en": "Where does it live?",
+    "ta": "இதன் இடம் எது?",
+    "hi": "इसकी जगह कहाँ है?"
+   },
+   "ages": "3-6",
+   "materials": [
+    "five everyday things in a basket"
+   ],
+   "prepare": "Choose things with clear homes.",
+   "demonstrate": "Walk one thing back to its place.",
+   "explore": "The child returns the others.",
+   "safety": "No medicines, blades or cleaners.",
+   "supervision": "A",
+   "objective": "Order and movement",
+   "followUp": "tidy_shelf",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "compost_start",
+   "category": "gardening",
+   "title": {
+    "en": "Start a compost pot",
+    "ta": "உரத்தொட்டி தொடங்கு",
+    "hi": "खाद का गमला शुरू करो"
+   },
+   "ages": "4-8",
+   "materials": [
+    "a pot with holes",
+    "dry leaves",
+    "peels",
+    "soil"
+   ],
+   "prepare": "Put dry leaves at the bottom.",
+   "demonstrate": "Add peels, then a thin layer of soil.",
+   "explore": "Add a little each day and look for changes.",
+   "safety": "No meat or milk. Wash hands after.",
+   "supervision": "N",
+   "objective": "Nothing is really thrown away",
+   "followUp": "sow_methi",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "stack_boxes",
+   "category": "practical_maths",
+   "title": {
+    "en": "Stack boxes by size",
+    "ta": "பெட்டிகளை அடுக்கு",
+    "hi": "डिब्बे आकार से रखो"
+   },
+   "ages": "2-4",
+   "materials": [
+    "five or more empty boxes"
+   ],
+   "prepare": "Remove staples and tape.",
+   "demonstrate": "Place the biggest box on the floor.",
+   "explore": "The child builds, looks, and rebuilds.",
+   "safety": "Light boxes only.",
+   "supervision": "A",
+   "objective": "Size felt with whole arms",
+   "followUp": "spoons_by_size",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "thick_thin_books",
+   "category": "sensory",
+   "title": {
+    "en": "Feel thick and thin",
+    "ta": "தடிமன், மெல்லியதைத் தொடு",
+    "hi": "मोटा-पतला छूकर जानो"
+   },
+   "ages": "2-6",
+   "materials": [
+    "books of different thickness"
+   ],
+   "prepare": "Choose five.",
+   "demonstrate": "Hold one between finger and thumb. Then the next.",
+   "explore": "The child orders them with eyes closed if they wish.",
+   "safety": "Watch for paper cuts.",
+   "supervision": "A",
+   "objective": "Thickness by touch, which a screen cannot give",
+   "followUp": "touch_bag",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "stick_lengths",
+   "category": "nature",
+   "title": {
+    "en": "Find sticks of five lengths",
+    "ta": "ஐந்து நீளக் குச்சிகள்",
+    "hi": "पाँच लंबाई की टहनियाँ"
+   },
+   "ages": "3-6",
+   "materials": [
+    "a walk with fallen sticks"
+   ],
+   "prepare": "Take a bag.",
+   "demonstrate": "Lay two sticks side by side with ends level.",
+   "explore": "The child gathers and orders them.",
+   "safety": "Sticks stay low, not near eyes.",
+   "supervision": "N",
+   "objective": "Compare length fairly",
+   "followUp": "five_leaves",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "lids_jars",
+   "category": "sensory",
+   "title": {
+    "en": "Find the lid for each jar",
+    "ta": "எந்த மூடி எதற்கு?",
+    "hi": "कौन सा ढक्कन किसका?"
+   },
+   "ages": "2-6",
+   "materials": [
+    "five plastic jars with lids"
+   ],
+   "prepare": "Take the lids off and mix them.",
+   "demonstrate": "Try one lid; if it does not fit, try another.",
+   "explore": "The child closes them all.",
+   "safety": "No glass; no small lids for under-threes.",
+   "supervision": "N",
+   "objective": "Fit and turn with the hands",
+   "followUp": "solids_at_home",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "colour_walk",
+   "category": "nature",
+   "title": {
+    "en": "A colour walk",
+    "ta": "வண்ண நடை",
+    "hi": "रंगों की सैर"
+   },
+   "ages": "2-6",
+   "materials": [
+    "nothing",
+    "perhaps a bag"
+   ],
+   "prepare": "Choose one colour before leaving.",
+   "demonstrate": "Point silently at the first one.",
+   "explore": "The child finds more and says where.",
+   "safety": "Do not pick unknown plants or berries.",
+   "supervision": "N",
+   "objective": "Notice colour in the world",
+   "followUp": "leaf_shades",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "same_colour_hunt",
+   "category": "home",
+   "title": {
+    "en": "Find things of one colour",
+    "ta": "ஒரே நிறப் பொருட்கள்",
+    "hi": "एक रंग की चीज़ें"
+   },
+   "ages": "2-6",
+   "materials": [
+    "a coloured cloth"
+   ],
+   "prepare": "Lay the cloth on the floor.",
+   "demonstrate": "Bring one thing that matches.",
+   "explore": "The child brings more. Look at how the shades differ.",
+   "safety": "Safe, unbreakable things only.",
+   "supervision": "A",
+   "objective": "Match colour in real light",
+   "followUp": "colour_walk",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "leaf_shades",
+   "category": "nature",
+   "title": {
+    "en": "Leaves from dark to light",
+    "ta": "இலைகள்: அடர் முதல் வெளிர்",
+    "hi": "पत्ते: गहरे से हल्के"
+   },
+   "ages": "4-8",
+   "materials": [
+    "fallen leaves"
+   ],
+   "prepare": "Collect about ten.",
+   "demonstrate": "Put the darkest at one end.",
+   "explore": "The child finds the order.",
+   "safety": "Wash hands afterwards.",
+   "supervision": "N",
+   "objective": "See small differences",
+   "followUp": "five_leaves",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "shape_hunt",
+   "category": "practical_maths",
+   "title": {
+    "en": "A shape hunt at home",
+    "ta": "வீட்டில் வடிவ வேட்டை",
+    "hi": "घर में आकार ढूँढो"
+   },
+   "ages": "3-6",
+   "materials": [
+    "a paper circle, square and triangle"
+   ],
+   "prepare": "Cut the shapes.",
+   "demonstrate": "Hold the circle against a plate.",
+   "explore": "The child looks for others.",
+   "safety": "None beyond usual care.",
+   "supervision": "A",
+   "objective": "See shape inside objects",
+   "followUp": "paper_shapes",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "solids_at_home",
+   "category": "sensory",
+   "title": {
+    "en": "Solids in a bag",
+    "ta": "பையில் கன வடிவங்கள்",
+    "hi": "थैली में ठोस आकार"
+   },
+   "ages": "3-8",
+   "materials": [
+    "a ball",
+    "a tin",
+    "a box",
+    "a cloth bag"
+   ],
+   "prepare": "Put them in the bag.",
+   "demonstrate": "Feel one without looking and say what it is like.",
+   "explore": "The child guesses, then takes it out.",
+   "safety": "No sharp tin edges.",
+   "supervision": "N",
+   "objective": "Know a solid by touch",
+   "followUp": "touch_bag",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "shadow_play",
+   "category": "outdoor",
+   "title": {
+    "en": "Play with shadows",
+    "ta": "நிழல் விளையாட்டு",
+    "hi": "परछाई का खेल"
+   },
+   "ages": "2-8",
+   "materials": [
+    "sunshine or a lamp",
+    "hands"
+   ],
+   "prepare": "Go out in the morning.",
+   "demonstrate": "Make one hand shape.",
+   "explore": "Trace a shadow with chalk. Return later: has it moved?",
+   "safety": "Never look at the sun. Shade and water in heat.",
+   "supervision": "N",
+   "objective": "Light, outline and time",
+   "followUp": "moon_diary",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "family_heights",
+   "category": "practical_maths",
+   "title": {
+    "en": "Who is taller?",
+    "ta": "யார் உயரம்?",
+    "hi": "कौन ऊँचा है?"
+   },
+   "ages": "3-8",
+   "materials": [
+    "a wall",
+    "paper tape"
+   ],
+   "prepare": "Ask who would like to be measured.",
+   "demonstrate": "Mark one height with tape.",
+   "explore": "The child marks others, toys too.",
+   "safety": "Bodies are never teased.",
+   "supervision": "A",
+   "objective": "Compare height",
+   "followUp": "stick_lengths",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "touch_bag",
+   "category": "sensory",
+   "title": {
+    "en": "The touch bag",
+    "ta": "தொடு பை",
+    "hi": "छूने की थैली"
+   },
+   "ages": "2-8",
+   "materials": [
+    "a cloth bag",
+    "cotton, a spoon, a leaf, a sponge, a stone"
+   ],
+   "prepare": "Put in five things.",
+   "demonstrate": "Reach in, feel, and describe before looking.",
+   "explore": "The child tells you what they feel: rough, cold, light.",
+   "safety": "Nothing sharp or tiny.",
+   "supervision": "N",
+   "objective": "Touch, weight and warmth, which need real things",
+   "followUp": "solids_at_home",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "sound_jars",
+   "category": "sensory",
+   "title": {
+    "en": "Make sound jars",
+    "ta": "ஒலிக் குடுவைகள்",
+    "hi": "आवाज़ वाले डिब्बे"
+   },
+   "ages": "3-8",
+   "materials": [
+    "six small opaque boxes",
+    "rice, sand, a bell"
+   ],
+   "prepare": "Fill boxes in pairs. Tape them shut.",
+   "demonstrate": "Shake one by your ear.",
+   "explore": "The child finds the pairs.",
+   "safety": "Tape firmly: small fillings can choke.",
+   "supervision": "N",
+   "objective": "Listen closely",
+   "followUp": "outdoor_sounds",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "outdoor_sounds",
+   "category": "outdoor",
+   "title": {
+    "en": "Listen to outdoor sounds",
+    "ta": "வெளிச் சத்தங்களைக் கேள்",
+    "hi": "बाहर की आवाज़ें सुनो"
+   },
+   "ages": "2-8",
+   "materials": [
+    "a place to sit"
+   ],
+   "prepare": "Sit down together.",
+   "demonstrate": "Close your eyes for a short while.",
+   "explore": "Each says what they heard. Near or far? Loud or soft?",
+   "safety": "Sit away from traffic.",
+   "supervision": "N",
+   "objective": "Attention through listening",
+   "followUp": "listen_walk",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "glass_tones",
+   "category": "sensory",
+   "title": {
+    "en": "Singing cups",
+    "ta": "பாடும் கோப்பைகள்",
+    "hi": "गाते प्याले"
+   },
+   "ages": "4-8",
+   "materials": [
+    "four steel cups",
+    "water",
+    "a spoon"
+   ],
+   "prepare": "Put different amounts of water in each.",
+   "demonstrate": "Tap one gently.",
+   "explore": "The child orders them from low to high.",
+   "safety": "Use steel, not glass. Wipe spills.",
+   "supervision": "N",
+   "objective": "Hear pitch",
+   "followUp": "sound_jars",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "leaf_stone_pattern",
+   "category": "nature",
+   "title": {
+    "en": "Leaf, stone, leaf, stone",
+    "ta": "இலை, கல், இலை, கல்",
+    "hi": "पत्ता, पत्थर, पत्ता, पत्थर"
+   },
+   "ages": "3-6",
+   "materials": [
+    "leaves and stones"
+   ],
+   "prepare": "Gather a handful of each.",
+   "demonstrate": "Lay leaf, stone, leaf, stone.",
+   "explore": "The child continues or invents a new order.",
+   "safety": "No stones small enough to swallow for under-fours.",
+   "supervision": "N",
+   "objective": "Make a pattern",
+   "followUp": "nature_collage",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "sort_home_objects",
+   "category": "home",
+   "title": {
+    "en": "Sort safe things from home",
+    "ta": "வீட்டுப் பொருட்களைப் பிரி",
+    "hi": "घर की चीज़ें छाँटो"
+   },
+   "ages": "3-6",
+   "materials": [
+    "ten safe objects",
+    "two trays"
+   ],
+   "prepare": "Mix them in a basket.",
+   "demonstrate": "Put two together and wonder why.",
+   "explore": "The child invents the groups. Ask how they chose.",
+   "safety": "Check for small or sharp parts.",
+   "supervision": "A",
+   "objective": "Make your own classes",
+   "followUp": "kim_tray",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "five_leaves",
+   "category": "nature",
+   "title": {
+    "en": "Look at five leaves",
+    "ta": "ஐந்து இலைகளைக் கவனி",
+    "hi": "पाँच पत्ते देखो"
+   },
+   "ages": "2-8",
+   "materials": [
+    "five fallen leaves",
+    "a magnifier if you have one"
+   ],
+   "prepare": "Lay them on white cloth.",
+   "demonstrate": "Turn one over and look at the back.",
+   "explore": "Order by size, or draw one.",
+   "safety": "Wash hands. Leave living plants alone.",
+   "supervision": "A",
+   "objective": "Careful looking",
+   "followUp": "leaf_print_real",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "kim_tray",
+   "category": "family",
+   "title": {
+    "en": "What is missing?",
+    "ta": "எது காணவில்லை?",
+    "hi": "क्या ग़ायब है?"
+   },
+   "ages": "4-8",
+   "materials": [
+    "five objects",
+    "a cloth"
+   ],
+   "prepare": "Set the objects on a tray.",
+   "demonstrate": "Look together, then cover.",
+   "explore": "Take one away. Later the child hides one from you.",
+   "safety": "None beyond usual care.",
+   "supervision": "A",
+   "objective": "Hold things in mind",
+   "followUp": "match_pictures",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "name_ten",
+   "category": "language",
+   "title": {
+    "en": "Name ten things in this room",
+    "ta": "பத்துப் பொருட்களின் பெயர் சொல்",
+    "hi": "दस चीज़ों के नाम बताओ"
+   },
+   "ages": "2-6",
+   "materials": [
+    "a room"
+   ],
+   "prepare": "Sit on the floor.",
+   "demonstrate": "Touch one thing and say its name.",
+   "explore": "The child goes on. Try your other language too.",
+   "safety": "None beyond usual care.",
+   "supervision": "A",
+   "objective": "Rich, exact words",
+   "followUp": "sound_hunt",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "fruit_taste",
+   "category": "sensory",
+   "title": {
+    "en": "Taste with eyes closed",
+    "ta": "கண் மூடிச் சுவை",
+    "hi": "आँख बंद कर चखो"
+   },
+   "ages": "3-8",
+   "materials": [
+    "three fruits cut small"
+   ],
+   "prepare": "Wash and cut the fruit.",
+   "demonstrate": "Smell first, then taste.",
+   "explore": "The child says what it is like: sour, sweet, crisp.",
+   "safety": "Know allergies. Cut grapes lengthways. Sit while eating.",
+   "supervision": "T",
+   "objective": "Taste and smell, which a screen cannot give",
+   "followUp": "sort_fruit_home",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "animal_watch",
+   "category": "outdoor",
+   "title": {
+    "en": "Watch one animal for a while",
+    "ta": "ஒரு விலங்கைக் கவனி",
+    "hi": "एक जानवर को देखो"
+   },
+   "ages": "2-8",
+   "materials": [
+    "a safe place to stand"
+   ],
+   "prepare": "Choose a cow, dog, squirrel or bird.",
+   "demonstrate": "Stand still and look.",
+   "explore": "What does it eat? How does it move?",
+   "safety": "Do not touch or feed animals you do not know.",
+   "supervision": "T",
+   "objective": "Patient observation",
+   "followUp": "bird_watch",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "feelings_chat",
+   "category": "family",
+   "title": {
+    "en": "How was your day?",
+    "ta": "உன் நாள் எப்படி?",
+    "hi": "तुम्हारा दिन कैसा था?"
+   },
+   "ages": "3-8",
+   "materials": [
+    "time together"
+   ],
+   "prepare": "Sit side by side.",
+   "demonstrate": "Say one feeling you had today and why.",
+   "explore": "Listen. Do not fix or correct.",
+   "safety": "If a child tells you something worrying, stay calm and seek help.",
+   "supervision": "A",
+   "objective": "Words for feelings",
+   "followUp": "tell_day",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "match_pictures",
+   "category": "language",
+   "title": {
+    "en": "Match pictures to real things",
+    "ta": "படமும் பொருளும்",
+    "hi": "चित्र और असली चीज़"
+   },
+   "ages": "2-4",
+   "materials": [
+    "picture cards or a leaflet",
+    "five real things"
+   ],
+   "prepare": "Cut pictures from a leaflet.",
+   "demonstrate": "Put one picture beside its thing.",
+   "explore": "The child matches the rest.",
+   "safety": "You use the scissors.",
+   "supervision": "A",
+   "objective": "A picture stands for a thing",
+   "followUp": "name_ten",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "opposite_moves",
+   "category": "language",
+   "title": {
+    "en": "Opposites with your body",
+    "ta": "உடலால் எதிர்ச்சொல்",
+    "hi": "शरीर से उल्टे शब्द"
+   },
+   "ages": "3-6",
+   "materials": [
+    "space to move"
+   ],
+   "prepare": "Clear the floor.",
+   "demonstrate": "Stand tall, then crouch low.",
+   "explore": "Take turns: fast and slow, near and far, loud and soft.",
+   "safety": "Mind furniture corners.",
+   "supervision": "A",
+   "objective": "Feel word meaning",
+   "followUp": "feelings_chat",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "rhyme_walk",
+   "category": "language",
+   "title": {
+    "en": "Rhymes on a walk",
+    "ta": "நடையில் ஒலிச் சொற்கள்",
+    "hi": "चलते-चलते तुकबंदी"
+   },
+   "ages": "4-8",
+   "materials": [
+    "a short walk"
+   ],
+   "prepare": "Choose a short word.",
+   "demonstrate": "Say cat, hat.",
+   "explore": "The child adds others. Silly words are welcome.",
+   "safety": "Hold hands near roads.",
+   "supervision": "N",
+   "objective": "Hear the ends of words",
+   "followUp": "sound_hunt",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "letter_in_sand",
+   "category": "language",
+   "title": {
+    "en": "Write in sand or flour",
+    "ta": "மணலில் எழுது",
+    "hi": "रेत में लिखो"
+   },
+   "ages": "3-6",
+   "materials": [
+    "a tray",
+    "dry sand, rava or flour"
+   ],
+   "prepare": "Spread a thin layer.",
+   "demonstrate": "Trace one letter slowly with two fingers.",
+   "explore": "The child traces, shakes the tray, and starts again.",
+   "safety": "Keep it out of eyes.",
+   "supervision": "N",
+   "objective": "Letter shape through touch",
+   "followUp": "letters_on_packets",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "sound_hunt",
+   "category": "language",
+   "title": {
+    "en": "A sound hunt",
+    "ta": "ஒலி வேட்டை",
+    "hi": "ध्वनि की खोज"
+   },
+   "ages": "3-6",
+   "materials": [
+    "a room"
+   ],
+   "prepare": "Choose a sound the child knows.",
+   "demonstrate": "Say: I see something that starts with mmm.",
+   "explore": "The child looks and guesses, then gives you one.",
+   "safety": "None beyond usual care.",
+   "supervision": "A",
+   "objective": "First sounds in speech",
+   "followUp": "name_ten",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "letters_on_packets",
+   "category": "language",
+   "title": {
+    "en": "Find letters on packets",
+    "ta": "பொட்டலங்களில் எழுத்துகள்",
+    "hi": "पैकेट पर अक्षर ढूँढो"
+   },
+   "ages": "4-8",
+   "materials": [
+    "food packets"
+   ],
+   "prepare": "Choose three packets.",
+   "demonstrate": "Point to one letter the child knows.",
+   "explore": "The child finds it again elsewhere.",
+   "safety": "Empty packets only; no plastic bags near faces.",
+   "supervision": "A",
+   "objective": "Letters live in the world",
+   "followUp": "labels_home",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "labels_home",
+   "category": "language",
+   "title": {
+    "en": "Label things at home",
+    "ta": "பொருட்களுக்குப் பெயர் ஒட்டு",
+    "hi": "चीज़ों पर नाम लगाओ"
+   },
+   "ages": "5-8",
+   "materials": [
+    "paper strips",
+    "pencil",
+    "tape"
+   ],
+   "prepare": "Cut five strips.",
+   "demonstrate": "Write one short word and stick it.",
+   "explore": "The child writes or chooses the others.",
+   "safety": "None beyond usual care.",
+   "supervision": "A",
+   "objective": "Reading with a purpose",
+   "followUp": "letters_on_packets",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "tell_day",
+   "category": "language",
+   "title": {
+    "en": "Tell the story of today",
+    "ta": "இன்றைய கதையைச் சொல்",
+    "hi": "आज की कहानी सुनाओ"
+   },
+   "ages": "3-8",
+   "materials": [
+    "paper and pencil if you like"
+   ],
+   "prepare": "Fold paper into three parts.",
+   "demonstrate": "Say: first, then, last.",
+   "explore": "The child tells or draws. Write their words exactly.",
+   "safety": "None beyond usual care.",
+   "supervision": "A",
+   "objective": "Order events in words",
+   "followUp": "feelings_chat",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "table_places",
+   "category": "practical_maths",
+   "title": {
+    "en": "One for each person",
+    "ta": "ஆளுக்கு ஒன்று",
+    "hi": "हर एक के लिए एक"
+   },
+   "ages": "2-6",
+   "materials": [
+    "spoons and people"
+   ],
+   "prepare": "Invite the child before a meal.",
+   "demonstrate": "Give one person one spoon.",
+   "explore": "The child goes round. Are there enough?",
+   "safety": "None beyond usual care.",
+   "supervision": "A",
+   "objective": "One-to-one matching",
+   "followUp": "count_fruit",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "count_fruit",
+   "category": "practical_maths",
+   "title": {
+    "en": "Count the fruit at home",
+    "ta": "பழங்களை எண்ணு",
+    "hi": "फल गिनो"
+   },
+   "ages": "2-6",
+   "materials": [
+    "a bowl of fruit"
+   ],
+   "prepare": "Put up to ten on the table.",
+   "demonstrate": "Touch and move each one as you count.",
+   "explore": "The child counts and recounts.",
+   "safety": "None beyond usual care.",
+   "supervision": "A",
+   "objective": "Counting real things",
+   "followUp": "handful_guess",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "step_count",
+   "category": "outdoor",
+   "title": {
+    "en": "Count the steps",
+    "ta": "படிகளை எண்ணு",
+    "hi": "सीढ़ियाँ गिनो"
+   },
+   "ages": "3-6",
+   "materials": [
+    "stairs or paving stones"
+   ],
+   "prepare": "Hold the rail.",
+   "demonstrate": "Say one number for each step.",
+   "explore": "Count up, then down.",
+   "safety": "Hold hands on stairs.",
+   "supervision": "T",
+   "objective": "Numbers with movement",
+   "followUp": "number_path",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "bundle_sticks",
+   "category": "practical_maths",
+   "title": {
+    "en": "Bundle sticks in tens",
+    "ta": "பத்துப் பத்தாகக் கட்டு",
+    "hi": "दस-दस की गड्डी"
+   },
+   "ages": "4-8",
+   "materials": [
+    "thirty ice-cream sticks",
+    "rubber bands"
+   ],
+   "prepare": "Put them in a box.",
+   "demonstrate": "Count ten and band them.",
+   "explore": "The child makes more bundles and counts by tens.",
+   "safety": "Keep bands from mouths.",
+   "supervision": "N",
+   "objective": "Ten as one group",
+   "followUp": "stones_numbers",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "stones_numbers",
+   "category": "practical_maths",
+   "title": {
+    "en": "Stones for each number",
+    "ta": "எண்ணுக்கேற்ற கற்கள்",
+    "hi": "अंक के लिए पत्थर"
+   },
+   "ages": "3-6",
+   "materials": [
+    "fifteen stones",
+    "number papers 1 to 5"
+   ],
+   "prepare": "Write the numbers.",
+   "demonstrate": "Put one stone below 1.",
+   "explore": "The child fills the rest. None should be left.",
+   "safety": "No small stones for under-fours.",
+   "supervision": "N",
+   "objective": "Quantity and numeral",
+   "followUp": "count_fruit",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "zero_game",
+   "category": "family",
+   "title": {
+    "en": "The zero game",
+    "ta": "பூஜ்ஜிய விளையாட்டு",
+    "hi": "शून्य का खेल"
+   },
+   "ages": "3-6",
+   "materials": [
+    "nothing"
+   ],
+   "prepare": "Stand together.",
+   "demonstrate": "Say: clap three times. Jump two times.",
+   "explore": "Then say: jump zero times.",
+   "safety": "Clear space for jumping.",
+   "supervision": "A",
+   "objective": "Zero as nothing to do",
+   "followUp": "step_count",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "number_path",
+   "category": "outdoor",
+   "title": {
+    "en": "A chalk number path",
+    "ta": "சுண்ணாம்பு எண் பாதை",
+    "hi": "चॉक की संख्या राह"
+   },
+   "ages": "3-8",
+   "materials": [
+    "chalk",
+    "ground"
+   ],
+   "prepare": "Draw ten squares.",
+   "demonstrate": "Step on 1 and say it.",
+   "explore": "The child hops, jumps back, or finds a number you call.",
+   "safety": "A flat, dry place away from cars.",
+   "supervision": "N",
+   "objective": "Number order with the body",
+   "followUp": "step_count",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "shoe_pairs",
+   "category": "practical_maths",
+   "title": {
+    "en": "Shoes in pairs",
+    "ta": "ஜோடிக் காலணிகள்",
+    "hi": "जूतों की जोड़ी"
+   },
+   "ages": "3-8",
+   "materials": [
+    "family shoes"
+   ],
+   "prepare": "Mix them on newspaper.",
+   "demonstrate": "Put one pair together.",
+   "explore": "Count by twos. Is one left over?",
+   "safety": "Wash hands afterwards.",
+   "supervision": "A",
+   "objective": "Pairs, even and odd",
+   "followUp": "bundle_sticks",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "handful_guess",
+   "category": "practical_maths",
+   "title": {
+    "en": "How many in a handful?",
+    "ta": "கைப்பிடியில் எத்தனை?",
+    "hi": "मुट्ठी में कितने?"
+   },
+   "ages": "4-8",
+   "materials": [
+    "large beans or buttons"
+   ],
+   "prepare": "Put them in a bowl.",
+   "demonstrate": "Take a handful and guess.",
+   "explore": "Count to see. Whose hand holds more?",
+   "safety": "Not for children who still put things in mouths.",
+   "supervision": "N",
+   "objective": "Estimate, then check",
+   "followUp": "count_fruit",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "add_steps",
+   "category": "practical_maths",
+   "title": {
+    "en": "Two groups together",
+    "ta": "இரு குழு ஒன்றாக",
+    "hi": "दो समूह साथ"
+   },
+   "ages": "4-8",
+   "materials": [
+    "spoons or fruit"
+   ],
+   "prepare": "Make a group of 2 and a group of 3.",
+   "demonstrate": "Push them together and count.",
+   "explore": "The child makes other groups.",
+   "safety": "None beyond usual care.",
+   "supervision": "A",
+   "objective": "Addition you can touch",
+   "followUp": "snack_left",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "snack_left",
+   "category": "kitchen",
+   "title": {
+    "en": "How many are left?",
+    "ta": "மீதம் எத்தனை?",
+    "hi": "कितने बचे?"
+   },
+   "ages": "4-8",
+   "materials": [
+    "a small snack in pieces"
+   ],
+   "prepare": "Put five pieces on a plate.",
+   "demonstrate": "Eat one. How many now?",
+   "explore": "The child eats and counts down.",
+   "safety": "Sit to eat. Know allergies.",
+   "supervision": "T",
+   "objective": "Taking away",
+   "followUp": "share_snack",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "share_snack",
+   "category": "kitchen",
+   "title": {
+    "en": "Share a snack fairly",
+    "ta": "சிற்றுண்டியைப் பகிர்",
+    "hi": "नाश्ता बराबर बाँटो"
+   },
+   "ages": "4-8",
+   "materials": [
+    "a snack in pieces",
+    "plates"
+   ],
+   "prepare": "Choose a number that shares evenly.",
+   "demonstrate": "Give one to each, then one more.",
+   "explore": "The child checks that each plate has the same.",
+   "safety": "Know allergies.",
+   "supervision": "N",
+   "objective": "Division as fairness",
+   "followUp": "cut_roti",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "ten_fingers",
+   "category": "family",
+   "title": {
+    "en": "Ten with fingers",
+    "ta": "விரல்களில் பத்து",
+    "hi": "उँगलियों से दस"
+   },
+   "ages": "5-8",
+   "materials": [
+    "two hands"
+   ],
+   "prepare": "Hold up ten fingers.",
+   "demonstrate": "Fold down three. Seven are up.",
+   "explore": "Take turns to fold and say both parts.",
+   "safety": "None beyond usual care.",
+   "supervision": "A",
+   "objective": "Pairs that make ten",
+   "followUp": "bundle_sticks",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "cut_roti",
+   "category": "kitchen",
+   "title": {
+    "en": "Halves and quarters of a roti",
+    "ta": "ரொட்டியில் பாதி, கால்",
+    "hi": "रोटी के आधे और चौथाई"
+   },
+   "ages": "4-8",
+   "materials": [
+    "a roti or chapati"
+   ],
+   "prepare": "Let it cool.",
+   "demonstrate": "Fold in half and tear. Fold again.",
+   "explore": "The child makes the parts and puts the circle back.",
+   "safety": "Food must be cool.",
+   "supervision": "N",
+   "objective": "Parts of a whole",
+   "followUp": "share_snack",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "day_times",
+   "category": "home",
+   "title": {
+    "en": "Clock times in our day",
+    "ta": "நம் நாளின் நேரங்கள்",
+    "hi": "हमारे दिन के समय"
+   },
+   "ages": "5-8",
+   "materials": [
+    "a clock with hands",
+    "paper"
+   ],
+   "prepare": "Draw two clock faces.",
+   "demonstrate": "Draw the time of breakfast.",
+   "explore": "The child draws hands for other parts of the day.",
+   "safety": "None beyond usual care.",
+   "supervision": "A",
+   "objective": "Time belongs to real events",
+   "followUp": "tell_day",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "real_coins",
+   "category": "practical_maths",
+   "title": {
+    "en": "Look at real coins",
+    "ta": "உண்மை நாணயங்கள்",
+    "hi": "असली सिक्के देखो"
+   },
+   "ages": "5-8",
+   "materials": [
+    "a few coins"
+   ],
+   "prepare": "Wash the coins.",
+   "demonstrate": "Rub one under paper with a pencil.",
+   "explore": "Sort by value. Make five rupees in two ways. Pay at a shop.",
+   "safety": "Coins are a choking risk for young children. Wash hands.",
+   "supervision": "T",
+   "objective": "Real money",
+   "followUp": "veg_market",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "where_from",
+   "category": "family",
+   "title": {
+    "en": "Where does our family come from?",
+    "ta": "நம் குடும்பம் எங்கிருந்து?",
+    "hi": "हमारा परिवार कहाँ से है?"
+   },
+   "ages": "4-8",
+   "materials": [
+    "a globe or atlas"
+   ],
+   "prepare": "Find your town on the map.",
+   "demonstrate": "Point to where you live.",
+   "explore": "Find places relatives live or were born.",
+   "safety": "None beyond usual care.",
+   "supervision": "A",
+   "objective": "Self and world",
+   "followUp": "greet_neighbour",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "greet_neighbour",
+   "category": "family",
+   "title": {
+    "en": "Greet someone in their language",
+    "ta": "அவர் மொழியில் வணக்கம்",
+    "hi": "उनकी भाषा में नमस्ते"
+   },
+   "ages": "3-8",
+   "materials": [
+    "a neighbour or shopkeeper you know"
+   ],
+   "prepare": "Learn one greeting together.",
+   "demonstrate": "Say it yourself first.",
+   "explore": "The child may say it, wave or stay quiet.",
+   "safety": "Only people you know, with you present.",
+   "supervision": "T",
+   "objective": "Respect and belonging",
+   "followUp": "family_song",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "draw_home",
+   "category": "art",
+   "title": {
+    "en": "Draw your home",
+    "ta": "உன் வீட்டை வரை",
+    "hi": "अपना घर बनाओ"
+   },
+   "ages": "3-8",
+   "materials": [
+    "paper",
+    "crayons"
+   ],
+   "prepare": "Sit where the child can see the house.",
+   "demonstrate": "Look before drawing.",
+   "explore": "The child draws. Ask them to tell you about it.",
+   "safety": "None beyond usual care.",
+   "supervision": "A",
+   "objective": "Look and record",
+   "followUp": "draw_flower",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "family_song",
+   "category": "family",
+   "title": {
+    "en": "Learn a family song",
+    "ta": "குடும்பப் பாட்டு கற்றுக்கொள்",
+    "hi": "परिवार का गीत सीखो"
+   },
+   "ages": "2-8",
+   "materials": [
+    "someone older who sings"
+   ],
+   "prepare": "Ask for a song from their childhood.",
+   "demonstrate": "Listen once.",
+   "explore": "Hum, clap or sing along. Record nothing unless they agree.",
+   "safety": "None beyond usual care.",
+   "supervision": "A",
+   "objective": "Music as heritage",
+   "followUp": "kitchen_band",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "count_vehicles",
+   "category": "outdoor",
+   "title": {
+    "en": "Count vehicles from a window",
+    "ta": "வாகனங்களை எண்ணு",
+    "hi": "गाड़ियाँ गिनो"
+   },
+   "ages": "3-8",
+   "materials": [
+    "a window or balcony",
+    "paper"
+   ],
+   "prepare": "Draw a bus, a bicycle and a car.",
+   "demonstrate": "Make one mark for one bus.",
+   "explore": "The child keeps marks. Which came most?",
+   "safety": "Window and balcony closed or grilled.",
+   "supervision": "T",
+   "objective": "Collect and compare",
+   "followUp": "handful_guess",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "island_tray",
+   "category": "sensory",
+   "title": {
+    "en": "Make an island and a lake",
+    "ta": "தீவும் ஏரியும் செய்",
+    "hi": "द्वीप और झील बनाओ"
+   },
+   "ages": "4-8",
+   "materials": [
+    "two trays",
+    "clay or dough",
+    "water"
+   ],
+   "prepare": "Press clay round one tray, leave a hole. In the other, put a lump in the middle.",
+   "demonstrate": "Pour water into the hollow: a lake.",
+   "explore": "The child pours round the lump: an island.",
+   "safety": "Wipe spills.",
+   "supervision": "N",
+   "objective": "Land and water, felt by hand",
+   "followUp": "pour_cups",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "nature_basket",
+   "category": "nature",
+   "title": {
+    "en": "A basket of living and nonliving",
+    "ta": "உயிருள்ளவை, உயிரற்றவை கூடை",
+    "hi": "सजीव-निर्जीव टोकरी"
+   },
+   "ages": "3-6",
+   "materials": [
+    "a basket",
+    "a walk"
+   ],
+   "prepare": "Take only fallen things.",
+   "demonstrate": "Pick a stone and ask: does it grow?",
+   "explore": "The child sorts and wonders. A seed is a good puzzle.",
+   "safety": "Avoid unknown berries, mushrooms and insects.",
+   "supervision": "N",
+   "objective": "Ask what living means",
+   "followUp": "five_leaves",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "pull_weed",
+   "category": "gardening",
+   "title": {
+    "en": "See a whole plant",
+    "ta": "முழுச் செடியைப் பார்",
+    "hi": "पूरा पौधा देखो"
+   },
+   "ages": "3-8",
+   "materials": [
+    "a common weed",
+    "newspaper"
+   ],
+   "prepare": "Water the soil first.",
+   "demonstrate": "Pull gently from the base.",
+   "explore": "Find root, stem and leaf. Draw them.",
+   "safety": "Use a weed you know is harmless. Wash hands.",
+   "supervision": "N",
+   "objective": "Real plant parts",
+   "followUp": "sow_methi",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "butterfly_watch",
+   "category": "nature",
+   "title": {
+    "en": "Look for butterflies",
+    "ta": "வண்ணத்துப்பூச்சி தேடு",
+    "hi": "तितलियाँ ढूँढो"
+   },
+   "ages": "3-8",
+   "materials": [
+    "flowers in sunshine"
+   ],
+   "prepare": "Stand near flowers.",
+   "demonstrate": "Move slowly and point with your eyes.",
+   "explore": "Look under leaves for eggs or caterpillars.",
+   "safety": "Do not touch caterpillars; some sting.",
+   "supervision": "N",
+   "objective": "Life cycles outdoors",
+   "followUp": "ant_trail",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "egg_look",
+   "category": "kitchen",
+   "title": {
+    "en": "Look inside an egg",
+    "ta": "முட்டைக்குள் பார்",
+    "hi": "अंडे के अंदर देखो"
+   },
+   "ages": "4-8",
+   "materials": [
+    "one egg",
+    "a bowl"
+   ],
+   "prepare": "Wash hands.",
+   "demonstrate": "Crack it into the bowl.",
+   "explore": "Find shell, white and yolk. Shop eggs have no chick inside.",
+   "safety": "Allergy check. Wash hands after raw egg.",
+   "supervision": "T",
+   "objective": "Observe closely",
+   "followUp": "fruit_taste",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "bird_watch",
+   "category": "outdoor",
+   "title": {
+    "en": "Watch birds",
+    "ta": "பறவைகளைக் கவனி",
+    "hi": "पक्षी देखो"
+   },
+   "ages": "3-8",
+   "materials": [
+    "a window or garden",
+    "a shallow bowl of water"
+   ],
+   "prepare": "Put the bowl outside.",
+   "demonstrate": "Sit still.",
+   "explore": "Notice colour, beak and walk. Draw one.",
+   "safety": "Change the water daily. Do not touch birds.",
+   "supervision": "A",
+   "objective": "Quiet observation",
+   "followUp": "animal_watch",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "ant_trail",
+   "category": "nature",
+   "title": {
+    "en": "Follow an ant trail",
+    "ta": "எறும்பு வரிசையைப் பின்தொடர்",
+    "hi": "चींटियों की राह देखो"
+   },
+   "ages": "3-8",
+   "materials": [
+    "a crumb of sugar"
+   ],
+   "prepare": "Find ants.",
+   "demonstrate": "Put the crumb near them.",
+   "explore": "Where do they go? What do they carry?",
+   "safety": "Some ants bite. Look, do not touch.",
+   "supervision": "N",
+   "objective": "Animals and their homes",
+   "followUp": "butterfly_watch",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "body_outline",
+   "category": "art",
+   "title": {
+    "en": "Draw round your body",
+    "ta": "உடலைச் சுற்றி வரை",
+    "hi": "शरीर के चारों ओर बनाओ"
+   },
+   "ages": "3-6",
+   "materials": [
+    "large paper or chalk on the ground"
+   ],
+   "prepare": "Ask if the child wants to.",
+   "demonstrate": "Draw round your own hand first.",
+   "explore": "Add eyes, hands and feet, and name them.",
+   "safety": "Stop if the child does not like it.",
+   "supervision": "T",
+   "objective": "Know your body",
+   "followUp": "opposite_moves",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "cloud_watch",
+   "category": "outdoor",
+   "title": {
+    "en": "Watch the clouds",
+    "ta": "மேகங்களைக் கவனி",
+    "hi": "बादल देखो"
+   },
+   "ages": "2-8",
+   "materials": [
+    "a mat"
+   ],
+   "prepare": "Lie down in shade.",
+   "demonstrate": "Say nothing for a while.",
+   "explore": "What moves? What shapes come?",
+   "safety": "Never look at the sun.",
+   "supervision": "N",
+   "objective": "Observe the sky",
+   "followUp": "moon_diary",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "moon_diary",
+   "category": "outdoor",
+   "title": {
+    "en": "Keep a moon diary",
+    "ta": "நிலா குறிப்பேடு",
+    "hi": "चाँद की डायरी"
+   },
+   "ages": "4-8",
+   "materials": [
+    "paper",
+    "a pencil"
+   ],
+   "prepare": "Draw ten circles.",
+   "demonstrate": "Shade the first one to match tonight.",
+   "explore": "Look every second night.",
+   "safety": "Go out together.",
+   "supervision": "T",
+   "objective": "See slow change",
+   "followUp": "shadow_play",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "float_bowl",
+   "category": "kitchen",
+   "title": {
+    "en": "Float or sink in a bowl",
+    "ta": "கிண்ணத்தில் மிதப்பு",
+    "hi": "कटोरे में तैरना-डूबना"
+   },
+   "ages": "3-8",
+   "materials": [
+    "a bowl of water",
+    "a leaf, spoon, cork, stone, coin"
+   ],
+   "prepare": "Set out a towel.",
+   "demonstrate": "Ask what might happen, then lower one thing in.",
+   "explore": "The child predicts and tests.",
+   "safety": "Stay beside the water. No small things for under-threes.",
+   "supervision": "T",
+   "objective": "Predict and test for real",
+   "followUp": "pour_cups",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "magnet_hunt",
+   "category": "home",
+   "title": {
+    "en": "A magnet hunt",
+    "ta": "காந்த வேட்டை",
+    "hi": "चुंबक की खोज"
+   },
+   "ages": "4-8",
+   "materials": [
+    "one large fridge magnet"
+   ],
+   "prepare": "Check the magnet is whole.",
+   "demonstrate": "Touch it to a steel spoon.",
+   "explore": "The child tests other things.",
+   "safety": "Only large magnets: swallowed magnets are an emergency. Keep from phones and cards.",
+   "supervision": "T",
+   "objective": "Test an idea",
+   "followUp": "float_bowl",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "draw_flower",
+   "category": "art",
+   "title": {
+    "en": "Draw a flower",
+    "ta": "ஒரு பூவை வரை",
+    "hi": "एक फूल बनाओ"
+   },
+   "ages": "3-8",
+   "materials": [
+    "one flower",
+    "paper",
+    "pencil"
+   ],
+   "prepare": "Put the flower in water.",
+   "demonstrate": "Look for a full breath before drawing.",
+   "explore": "The child draws what they see.",
+   "safety": "Ask before picking.",
+   "supervision": "A",
+   "objective": "See, then draw",
+   "followUp": "draw_home",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "paint_fingers",
+   "category": "art",
+   "title": {
+    "en": "Real finger paint",
+    "ta": "உண்மை விரல் வண்ணம்",
+    "hi": "असली उँगली पेंट"
+   },
+   "ages": "2-6",
+   "materials": [
+    "flour, water and food colour",
+    "paper",
+    "an apron"
+   ],
+   "prepare": "Cook flour and water to a paste. Let it cool.",
+   "demonstrate": "Make one slow line.",
+   "explore": "The child paints. Say what you see, not good or bad.",
+   "safety": "Taste-safe paint for toddlers; colours can stain.",
+   "supervision": "T",
+   "objective": "Touch and colour",
+   "followUp": "mix_paint",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "paper_shapes",
+   "category": "art",
+   "title": {
+    "en": "Pictures from paper shapes",
+    "ta": "காகித வடிவப் படம்",
+    "hi": "काग़ज़ के आकारों से चित्र"
+   },
+   "ages": "3-8",
+   "materials": [
+    "coloured paper",
+    "glue",
+    "child scissors"
+   ],
+   "prepare": "Cut some shapes together.",
+   "demonstrate": "Put two together to make something.",
+   "explore": "The child arranges, then glues.",
+   "safety": "Blunt scissors.",
+   "supervision": "N",
+   "objective": "Compose with shapes",
+   "followUp": "shape_hunt",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "fold_paint",
+   "category": "art",
+   "title": {
+    "en": "Fold-and-press painting",
+    "ta": "மடித்து அழுத்தும் ஓவியம்",
+    "hi": "मोड़कर छापो"
+   },
+   "ages": "3-8",
+   "materials": [
+    "paper",
+    "paint"
+   ],
+   "prepare": "Fold and open the paper.",
+   "demonstrate": "Drop paint on one half.",
+   "explore": "Fold, press, open.",
+   "safety": "Washable paint.",
+   "supervision": "N",
+   "objective": "Symmetry by hand",
+   "followUp": "paint_fingers",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "leaf_print_real",
+   "category": "art",
+   "title": {
+    "en": "Print with real leaves",
+    "ta": "உண்மை இலை அச்சு",
+    "hi": "असली पत्ते की छाप"
+   },
+   "ages": "3-8",
+   "materials": [
+    "fallen leaves",
+    "paint",
+    "paper"
+   ],
+   "prepare": "Dry the leaves.",
+   "demonstrate": "Paint the back of a leaf and press.",
+   "explore": "The child tries other leaves.",
+   "safety": "Known, harmless leaves. Wash hands.",
+   "supervision": "N",
+   "objective": "Leaf veins you can see",
+   "followUp": "five_leaves",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "rice_kolam",
+   "category": "art",
+   "title": {
+    "en": "Kolam with rice flour",
+    "ta": "அரிசி மாவுக் கோலம்",
+    "hi": "चावल के आटे की रंगोली"
+   },
+   "ages": "3-8",
+   "materials": [
+    "rice flour",
+    "clean ground"
+   ],
+   "prepare": "Sweep the ground.",
+   "demonstrate": "Make four dots and join them.",
+   "explore": "The child makes their own.",
+   "safety": "Keep powder from eyes.",
+   "supervision": "N",
+   "objective": "Pattern in daily life",
+   "followUp": "leaf_stone_pattern",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "nature_collage",
+   "category": "art",
+   "title": {
+    "en": "A nature collage",
+    "ta": "இயற்கை ஒட்டுப்படம்",
+    "hi": "प्रकृति का कोलाज"
+   },
+   "ages": "3-8",
+   "materials": [
+    "fallen leaves, petals, twigs",
+    "paper",
+    "glue"
+   ],
+   "prepare": "Gather on a walk.",
+   "demonstrate": "Lay things down before gluing.",
+   "explore": "The child arranges as they like.",
+   "safety": "No unknown plants.",
+   "supervision": "N",
+   "objective": "Arrange natural things",
+   "followUp": "leaf_print_real",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "mix_paint",
+   "category": "art",
+   "title": {
+    "en": "Mix real colours",
+    "ta": "உண்மை வண்ணக் கலவை",
+    "hi": "असली रंग मिलाओ"
+   },
+   "ages": "3-8",
+   "materials": [
+    "red, yellow and blue paint",
+    "a plate"
+   ],
+   "prepare": "Put three small dots of paint.",
+   "demonstrate": "Pull a little yellow into blue.",
+   "explore": "The child mixes and names new colours.",
+   "safety": "Washable paint.",
+   "supervision": "N",
+   "objective": "Colour change by hand",
+   "followUp": "paint_fingers",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "kitchen_band",
+   "category": "family",
+   "title": {
+    "en": "A kitchen band",
+    "ta": "சமையலறை இசைக்குழு",
+    "hi": "रसोई का बैंड"
+   },
+   "ages": "2-8",
+   "materials": [
+    "pots",
+    "wooden spoons"
+   ],
+   "prepare": "Put pots upside down.",
+   "demonstrate": "Tap a slow beat.",
+   "explore": "The child joins, leads, stops.",
+   "safety": "Mind ears: soft spoons, short time.",
+   "supervision": "N",
+   "objective": "Beat and listening",
+   "followUp": "family_song",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "thank_card",
+   "category": "family",
+   "title": {
+    "en": "Make a thank-you card",
+    "ta": "நன்றி அட்டை செய்",
+    "hi": "धन्यवाद कार्ड बनाओ"
+   },
+   "ages": "3-8",
+   "materials": [
+    "paper",
+    "pencil"
+   ],
+   "prepare": "Think of someone kind.",
+   "demonstrate": "Fold the paper.",
+   "explore": "The child draws. Write their words exactly. Giving it is their choice.",
+   "safety": "None beyond usual care.",
+   "supervision": "A",
+   "objective": "Notice kindness",
+   "followUp": "tell_day",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "help_words",
+   "category": "family",
+   "title": {
+    "en": "Practise asking for help",
+    "ta": "உதவி கேட்கப் பழகு",
+    "hi": "मदद माँगने का अभ्यास"
+   },
+   "ages": "3-8",
+   "materials": [
+    "a tight jar"
+   ],
+   "prepare": "Say you find it hard yourself.",
+   "demonstrate": "Ask the child: could you help me, please?",
+   "explore": "Swap. Practise saying no, thank you as well.",
+   "safety": "None beyond usual care.",
+   "supervision": "A",
+   "objective": "Ask and offer",
+   "followUp": "home_places",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "turn_game",
+   "category": "family",
+   "title": {
+    "en": "Roll the ball and wait",
+    "ta": "பந்தை உருட்டி காத்திரு",
+    "hi": "गेंद लुढ़काओ और रुको"
+   },
+   "ages": "2-6",
+   "materials": [
+    "a soft ball"
+   ],
+   "prepare": "Sit facing each other.",
+   "demonstrate": "Roll and say: your turn.",
+   "explore": "Continue as long as it is pleasant.",
+   "safety": "Soft ball indoors.",
+   "supervision": "A",
+   "objective": "Turns you can feel",
+   "followUp": "waiting_game",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "listen_walk",
+   "category": "nature",
+   "title": {
+    "en": "A listening walk",
+    "ta": "கேட்கும் நடை",
+    "hi": "सुनने की सैर"
+   },
+   "ages": "2-8",
+   "materials": [
+    "a quiet path"
+   ],
+   "prepare": "Agree not to talk for a while.",
+   "demonstrate": "Cup a hand behind your ear.",
+   "explore": "Stop and share what you heard.",
+   "safety": "Hold hands near roads.",
+   "supervision": "T",
+   "objective": "Listen to the world",
+   "followUp": "outdoor_sounds",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "waiting_game",
+   "category": "family",
+   "title": {
+    "en": "Things to do while waiting",
+    "ta": "காத்திருக்கையில் செய்ய",
+    "hi": "इंतज़ार में क्या करें"
+   },
+   "ages": "3-8",
+   "materials": [
+    "nothing"
+   ],
+   "prepare": "Notice that waiting is hard.",
+   "demonstrate": "Find three blue things.",
+   "explore": "The child chooses the next thing to look for.",
+   "safety": "None beyond usual care.",
+   "supervision": "A",
+   "objective": "Patience with something to do",
+   "followUp": "colour_walk",
+   "review": "pending",
+   "version": 1
+  },
+  {
+   "id": "space_hoops",
+   "category": "family",
+   "title": {
+    "en": "My space circle",
+    "ta": "என் வட்டம்",
+    "hi": "मेरा घेरा"
+   },
+   "ages": "3-8",
+   "materials": [
+    "chalk or a hoop"
+   ],
+   "prepare": "Draw a circle for each person.",
+   "demonstrate": "Ask: may I come in?",
+   "explore": "The child says yes or no. Respect every answer.",
+   "safety": "Teach that no is always allowed, with adults too.",
+   "supervision": "A",
+   "objective": "Boundaries and consent",
+   "followUp": "help_words",
+   "review": "pending",
+   "version": 1
+  }
+ ]
+}

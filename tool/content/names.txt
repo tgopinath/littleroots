@@ -1,0 +1,195 @@
+apple|apple|ஆப்பிள்|सेब
+orange|orange|ஆரஞ்சு|संतरा
+lemon|lemon|எலுமிச்சை|नींबू
+pear|pear|பேரிக்காய்|नाशपाती
+banana|bananas|வாழைப்பழம்|केला
+mango|mango|மாம்பழம்|आम
+grapes|grapes|திராட்சை|अंगूर
+strawberry|strawberry|ஸ்ட்ராபெர்ரி|स्ट्रॉबेरी
+watermelon|watermelon|தர்பூசணி|तरबूज
+tomato|tomato|தக்காளி|टमाटर
+carrot|carrot|கேரட்|गाजर
+brinjal|brinjal|கத்தரிக்காய்|बैंगन
+potato|potato|உருளைக்கிழங்கு|आलू
+onion|onion|வெங்காயம்|प्याज़
+cucumber|cucumber|வெள்ளரிக்காய்|खीरा
+chilli|chilli|மிளகாய்|मिर्च
+peas|peas|பட்டாணி|मटर
+egg|egg|முட்டை|अंडा
+cup|cup|கோப்பை|प्याला
+bowl|bowl|கிண்ணம்|कटोरा
+plate|plate|தட்டு|थाली
+jug|jug|குடுவை|जग
+spoon|spoon|கரண்டி|चम्मच
+fork|fork|முட்கரண்டி|काँटा
+key|key|சாவி|चाबी
+coin|coin|நாணயம்|सिक्का
+stone|stone|கல்|पत्थर
+block|wooden block|மரக்கட்டை|लकड़ी का टुकड़ा
+ball|ball|பந்து|गेंद
+cork|cork|தக்கை|कॉर्क
+sponge|sponge|பஞ்சு|स्पंज
+feather|feather|இறகு|पंख
+stick|stick|குச்சி|टहनी
+paperclip|paper clip|காகிதக் கவ்வி|पेपर क्लिप
+nail|iron nail|இரும்பு ஆணி|लोहे की कील
+button|button|பொத்தான்|बटन
+basket|basket|கூடை|टोकरी
+pot|flower pot|பூந்தொட்டி|गमला
+potplant|plant|செடி|पौधा
+wateringcan|watering can|பூவாளி|फुहारा
+bead|bead|மணி|मोती
+acorn|seed|விதை|बीज
+leaf|leaf|இலை|पत्ता
+bottle|bottle|புட்டி|बोतल
+chrysalis|chrysalis|கூட்டுப்புழு|प्यूपा
+cube|cube|கனசதுரம்|घन
+sphere|sphere|கோளம்|गोला
+cylinder|cylinder|உருளை|बेलन
+cone|cone|கூம்பு|शंकु
+pyramid|pyramid|சதுரப் பிரமிடு|पिरामिड
+prism|triangular prism|முக்கோணப் பட்டகம்|त्रिभुज प्रिज़्म
+ovoid|ovoid|முட்டை வடிவம்|अंडाकार ठोस
+ellipsoid|ellipsoid|நீள்கோளம்|दीर्घगोला
+elephant|elephant|யானை|हाथी
+cow|cow|பசு|गाय
+dog|dog|நாய்|कुत्ता
+cat|cat|பூனை|बिल्ली
+horse|horse|குதிரை|घोड़ा
+goat|goat|ஆடு|बकरी
+sheep|sheep|செம்மறி ஆடு|भेड़
+tiger|tiger|புலி|बाघ
+giraffe|giraffe|ஒட்டகச்சிவிங்கி|जिराफ़
+monkey|monkey|குரங்கு|बंदर
+rabbit|rabbit|முயல்|खरगोश
+squirrel|squirrel|அணில்|गिलहरी
+deer|deer|மான்|हिरण
+rooster|rooster|சேவல்|मुर्गा
+chick|chick|கோழிக்குஞ்சு|चूज़ा
+hatching|hatching chick|முட்டையிலிருந்து வரும் குஞ்சு|अंडे से निकलता चूज़ा
+duck|duck|வாத்து|बत्तख
+parrot|parrot|கிளி|तोता
+peacock|peacock|மயில்|मोर
+owl|owl|ஆந்தை|उल्लू
+dove|dove|புறா|कबूतर
+fish|fish|மீன்|मछली
+dolphin|dolphin|டால்பின்|डॉल्फ़िन
+octopus|octopus|எண்காலி|ऑक्टोपस
+shark|shark|சுறா|शार्क
+whale|whale|திமிங்கலம்|व्हेल
+crab|crab|நண்டு|केकड़ा
+turtle|turtle|ஆமை|कछुआ
+snake|snake|பாம்பு|साँप
+lizard|lizard|பல்லி|छिपकली
+crocodile|crocodile|முதலை|मगरमच्छ
+butterfly|butterfly|வண்ணத்துப்பூச்சி|तितली
+bee|bee|தேனீ|मधुमक्खी
+ladybird|ladybird|பொறிவண்டு|लेडीबर्ड
+ant|ant|எறும்பு|चींटी
+snail|snail|நத்தை|घोंघा
+caterpillar|caterpillar|கம்பளிப்புழு|इल्ली
+nest|nest|கூடு|घोंसला
+car|car|கார்|कार
+bus|bus|பேருந்து|बस
+train|train|ரயில்|रेलगाड़ी
+bicycle|bicycle|மிதிவண்டி|साइकिल
+boat|sailing boat|பாய்மரப் படகு|नाव
+plane|aeroplane|விமானம்|हवाई जहाज़
+helicopter|helicopter|ஹெலிகாப்டர்|हेलीकॉप्टर
+auto|auto rickshaw|ஆட்டோ|ऑटो रिक्शा
+tractor|tractor|டிராக்டர்|ट्रैक्टर
+truck|truck|லாரி|ट्रक
+ship|ship|கப்பல்|जहाज़
+tshirt|shirt|சட்டை|कमीज़
+trousers|trousers|கால்சட்டை|पतलून
+dress|dress|கவுன்|फ़्रॉक
+sock|socks|காலுறை|मोज़े
+shoe|shoe|காலணி|जूता
+gloves|gloves|கையுறை|दस्ताने
+scarf|scarf|கழுத்துத் துணி|मफ़लर
+cap|cap|தொப்பி|टोपी
+umbrella|umbrella|குடை|छाता
+bag|school bag|பள்ளிப் பை|बस्ता
+sari|sari|புடவை|साड़ी
+chair|chair|நாற்காலி|कुर्सी
+bed|bed|கட்டில்|बिस्तर
+door|door|கதவு|दरवाज़ा
+window|window|ஜன்னல்|खिड़की
+lamp|light bulb|மின்விளக்கு|बल्ब
+broom|broom|துடைப்பம்|झाड़ू
+bucket|bucket|வாளி|बालटी
+soap|soap|சோப்பு|साबुन
+toothbrush|toothbrush|பல் துலக்கி|टूथब्रश
+teddy|teddy bear|கரடி பொம்மை|टेडी बियर
+pencil|pencil|பென்சில்|पेंसिल
+scissors|scissors|கத்தரிக்கோல்|कैंची
+books|books|புத்தகங்கள்|किताबें
+clock|clock|கடிகாரம்|घड़ी
+lotion|lotion bottle|லோஷன் புட்டி|लोशन की बोतल
+washing|tap|குழாய்|नल
+towel|paper roll|காகிதச் சுருள்|काग़ज़ का रोल
+sun|sun|சூரியன்|सूरज
+cloud|cloud|மேகம்|बादल
+rain|rain|மழை|बारिश
+rainbow|rainbow|வானவில்|इंद्रधनुष
+snowflake|snow|பனி|बर्फ़
+lightning|lightning|மின்னல்|बिजली
+wind|wind|காற்று|हवा
+seedling|seedling|நாற்று|अंकुर
+tree|tree|மரம்|पेड़
+palm|palm tree|பனை மரம்|ताड़ का पेड़
+cactus|cactus|கள்ளிச்செடி|कैक्टस
+sunflower|sunflower|சூரியகாந்தி|सूरजमुखी
+tulip|tulip|துலிப் மலர்|ट्यूलिप
+flower|flower|பூ|फूल
+fallenleaf|dry leaf|காய்ந்த இலை|सूखा पत्ता
+mapleleaf|maple leaf|மேப்பிள் இலை|मेपल का पत्ता
+leaves|leaves|இலைகள்|पत्तियाँ
+moon|moon|நிலா|चाँद
+star|star|நட்சத்திரம்|तारा
+mountain|mountain|மலை|पहाड़
+island|island|தீவு|द्वीप
+desert|desert|பாலைவனம்|रेगिस्तान
+river|river|ஆறு|नदी
+wave|sea|கடல்|समुद्र
+drop|water drop|நீர்த்துளி|पानी की बूँद
+drum|drum|டிரம்|ड्रम
+violin|violin|வயலின்|वायलिन
+trumpet|trumpet|எக்காளம்|तुरही
+guitar|guitar|கிட்டார்|गिटार
+longdrum|long drum|நீள மேளம்|लंबा ढोल
+flute|flute|புல்லாங்குழல்|बाँसुरी
+keyboard|piano|பியானோ|पियानो
+house|house|வீடு|घर
+building|tall building|உயரமான கட்டடம்|ऊँची इमारत
+hut|hut|குடிசை|झोंपड़ी
+tent|tent|கூடாரம்|तंबू
+eye|eye|கண்|आँख
+ear|ear|காது|कान
+nose|nose|மூக்கு|नाक
+tongue|tongue|நாக்கு|जीभ
+hand|hand|கை|हाथ
+foot|foot|பாதம்|पैर
+leg|leg|கால்|टाँग
+tooth|tooth|பல்|दाँत
+happy|happy|மகிழ்ச்சி|खुश
+sad|sad|சோகம்|उदास
+angry|angry|கோபம்|गुस्सा
+worried|worried|கவலை|चिंतित
+calm|calm|அமைதி|शांत
+surprised|surprised|ஆச்சரியம்|हैरान
+newspaper|newspaper|செய்தித்தாள்|अख़बार
+can|tin can|தகர டப்பா|टिन का डिब्बा
+box|cardboard box|அட்டைப் பெட்டி|गत्ते का डिब्बा
+bread|bread|ரொட்டி|ब्रेड
+rice|rice|சோறு|चावल
+milk|milk|பால்|दूध
+cheese|cheese|பாலாடைக்கட்டி|चीज़
+dosa|pancakes|அப்பம்|पैनकेक
+magnet|magnet|காந்தம்|चुंबक
+scales|scales|தராசு|तराज़ू
+bell|bell|மணி|घंटी
+kite|kite|பட்டம்|पतंग
+diya|oil lamp|அகல் விளக்கு|दीया
+gift|gift|பரிசு|तोहफ़ा
+globe|globe|பூமி உருண்டை|ग्लोब

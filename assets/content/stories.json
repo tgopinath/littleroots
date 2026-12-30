@@ -1,0 +1,255 @@
+{
+ "schemaVersion": 1,
+ "stories": [
+  {
+   "id": "seed",
+   "title": {
+    "en": "The small seed",
+    "ta": "சிறிய விதை",
+    "hi": "छोटा बीज"
+   },
+   "pages": [
+    {
+     "object": "acorn",
+     "text": {
+      "en": "Meena found a small brown seed.",
+      "ta": "மீனா ஒரு சிறிய பழுப்பு விதையைக் கண்டாள்.",
+      "hi": "मीना को एक छोटा भूरा बीज मिला।"
+     }
+    },
+    {
+     "object": "pot",
+     "text": {
+      "en": "She pushed it into soft soil.",
+      "ta": "அதை மென்மையான மண்ணில் வைத்தாள்.",
+      "hi": "उसने उसे नरम मिट्टी में दबाया।"
+     }
+    },
+    {
+     "object": "wateringcan",
+     "text": {
+      "en": "Every morning she gave it a little water.",
+      "ta": "தினமும் காலையில் கொஞ்சம் தண்ணீர் ஊற்றினாள்.",
+      "hi": "हर सुबह वह थोड़ा पानी देती।"
+     }
+    },
+    {
+     "object": "sun",
+     "text": {
+      "en": "Many days passed. Nothing showed. Meena waited.",
+      "ta": "பல நாட்கள் கடந்தன. எதுவும் தெரியவில்லை. மீனா காத்திருந்தாள்.",
+      "hi": "कई दिन बीते। कुछ नहीं दिखा। मीना ने इंतज़ार किया।"
+     }
+    },
+    {
+     "object": "seedling",
+     "text": {
+      "en": "Then, two green leaves!",
+      "ta": "பிறகு, இரண்டு பச்சை இலைகள்!",
+      "hi": "फिर, दो हरी पत्तियाँ!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rain",
+   "title": {
+    "en": "Listening to the rain",
+    "ta": "மழையைக் கேட்டபடி",
+    "hi": "बारिश को सुनते हुए"
+   },
+   "pages": [
+    {
+     "object": "cloud",
+     "text": {
+      "en": "A big grey cloud came over the village.",
+      "ta": "பெரிய சாம்பல் மேகம் ஊரின் மேல் வந்தது.",
+      "hi": "गाँव के ऊपर बड़ा सलेटी बादल आया।"
+     }
+    },
+    {
+     "object": "drop",
+     "text": {
+      "en": "One drop fell. Then another.",
+      "ta": "ஒரு துளி விழுந்தது. பிறகு இன்னொன்று.",
+      "hi": "एक बूँद गिरी। फिर एक और।"
+     }
+    },
+    {
+     "object": "rain",
+     "text": {
+      "en": "The rain sang on the roof.",
+      "ta": "கூரையில் மழை பாடியது.",
+      "hi": "छत पर बारिश गाने लगी।"
+     }
+    },
+    {
+     "object": "duck",
+     "text": {
+      "en": "The duck walked out to enjoy it.",
+      "ta": "வாத்து மழையில் மகிழ வெளியே வந்தது.",
+      "hi": "बत्तख मज़ा लेने बाहर निकली।"
+     }
+    },
+    {
+     "object": "rainbow",
+     "text": {
+      "en": "When it stopped, a rainbow was there.",
+      "ta": "மழை நின்றதும் வானவில் தெரிந்தது.",
+      "hi": "बारिश रुकी तो इंद्रधनुष दिखा।"
+     }
+    }
+   ]
+  },
+  {
+   "id": "nest",
+   "title": {
+    "en": "The nest by the window",
+    "ta": "ஜன்னல் அருகே ஒரு கூடு",
+    "hi": "खिड़की के पास घोंसला"
+   },
+   "pages": [
+    {
+     "object": "window",
+     "text": {
+      "en": "Arun saw a bird outside his window.",
+      "ta": "அருண் ஜன்னலுக்கு வெளியே ஒரு பறவையைப் பார்த்தான்.",
+      "hi": "अरुण ने खिड़की के बाहर एक चिड़िया देखी।"
+     }
+    },
+    {
+     "object": "stick",
+     "text": {
+      "en": "It carried one thin stick at a time.",
+      "ta": "அது ஒரு நேரத்தில் ஒரு மெல்லிய குச்சி கொண்டு வந்தது.",
+      "hi": "वह एक बार में एक पतली टहनी लाती।"
+     }
+    },
+    {
+     "object": "nest",
+     "text": {
+      "en": "Slowly, the sticks became a nest.",
+      "ta": "மெதுவாக, குச்சிகள் கூடாக மாறின.",
+      "hi": "धीरे-धीरे टहनियाँ घोंसला बन गईं।"
+     }
+    },
+    {
+     "object": "eye",
+     "text": {
+      "en": "Arun did not touch it. He watched quietly.",
+      "ta": "அருண் அதைத் தொடவில்லை. அமைதியாகப் பார்த்தான்.",
+      "hi": "अरुण ने छुआ नहीं। वह चुपचाप देखता रहा।"
+     }
+    },
+    {
+     "object": "dove",
+     "text": {
+      "en": "One day, small wings flew out.",
+      "ta": "ஒரு நாள், சிறிய சிறகுகள் பறந்து சென்றன.",
+      "hi": "एक दिन, छोटे पंख उड़ चले।"
+     }
+    }
+   ]
+  },
+  {
+   "id": "snail",
+   "title": {
+    "en": "The snail takes its time",
+    "ta": "நத்தைக்கு அவசரமில்லை",
+    "hi": "घोंघे को जल्दी नहीं"
+   },
+   "pages": [
+    {
+     "object": "snail",
+     "text": {
+      "en": "A snail set out for the garden wall.",
+      "ta": "ஒரு நத்தை தோட்டச் சுவரை நோக்கிப் புறப்பட்டது.",
+      "hi": "एक घोंघा बगीचे की दीवार की ओर चला।"
+     }
+    },
+    {
+     "object": "rabbit",
+     "text": {
+      "en": "A rabbit ran past. The snail went on.",
+      "ta": "முயல் ஓடிச் சென்றது. நத்தை தொடர்ந்து நகர்ந்தது.",
+      "hi": "खरगोश दौड़ गया। घोंघा चलता रहा।"
+     }
+    },
+    {
+     "object": "flower",
+     "text": {
+      "en": "It saw a yellow flower and stopped to look.",
+      "ta": "மஞ்சள் பூவைக் கண்டு நின்று பார்த்தது.",
+      "hi": "उसने पीला फूल देखा और रुक गया।"
+     }
+    },
+    {
+     "object": "leaf",
+     "text": {
+      "en": "It rested under a cool leaf.",
+      "ta": "குளிர்ந்த இலையின் கீழ் ஓய்வெடுத்தது.",
+      "hi": "उसने ठंडे पत्ते के नीचे आराम किया।"
+     }
+    },
+    {
+     "object": "moon",
+     "text": {
+      "en": "By moonlight, it reached the wall. It was a good day.",
+      "ta": "நிலவொளியில் சுவரை அடைந்தது. அது ஒரு நல்ல நாள்.",
+      "hi": "चाँदनी में वह दीवार तक पहुँचा। दिन अच्छा था।"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mango",
+   "title": {
+    "en": "One mango, four friends",
+    "ta": "ஒரு மாம்பழம், நான்கு நண்பர்கள்",
+    "hi": "एक आम, चार दोस्त"
+   },
+   "pages": [
+    {
+     "object": "mango",
+     "text": {
+      "en": "One ripe mango fell from the tree.",
+      "ta": "மரத்திலிருந்து ஒரு பழுத்த மாம்பழம் விழுந்தது.",
+      "hi": "पेड़ से एक पका आम गिरा।"
+     }
+    },
+    {
+     "object": "monkey",
+     "text": {
+      "en": "The monkey picked it up. The parrot looked.",
+      "ta": "குரங்கு அதை எடுத்தது. கிளி பார்த்தது.",
+      "hi": "बंदर ने उसे उठाया। तोते ने देखा।"
+     }
+    },
+    {
+     "object": "squirrel",
+     "text": {
+      "en": "The squirrel and the ant came too.",
+      "ta": "அணிலும் எறும்பும் வந்தன.",
+      "hi": "गिलहरी और चींटी भी आईं।"
+     }
+    },
+    {
+     "object": "plate",
+     "text": {
+      "en": "The monkey thought. Then it made four parts.",
+      "ta": "குரங்கு யோசித்தது. பிறகு நான்கு பங்காக்கியது.",
+      "hi": "बंदर ने सोचा। फिर चार हिस्से किए।"
+     }
+    },
+    {
+     "object": "acorn",
+     "text": {
+      "en": "They planted what was left, for next time.",
+      "ta": "மீதமிருந்த விதையை அடுத்த முறைக்காக நட்டன.",
+      "hi": "जो बचा, उसे अगली बार के लिए बो दिया।"
+     }
+    }
+   ]
+  }
+ ]
+}

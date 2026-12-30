@@ -1,0 +1,123 @@
+app|LittleRoots|LittleRoots|LittleRoots
+tagline|Grow naturally. Learn independently.|இயல்பாக வளர். சுயமாகக் கற்றுக்கொள்.|सहज बढ़ो। खुद सीखो।
+classroom|My Classroom|என் வகுப்பறை|मेरी कक्षा
+explore|Explore|தேடு|खोजो
+real_world|Real World|நிஜ உலகம்|असली दुनिया
+peace|Peace Corner|அமைதி மூலை|शांति कोना
+practical_life|Practical Life|அன்றாட வாழ்க்கை|रोज़ के काम
+sensorial|Senses|புலன்கள்|इंद्रियाँ
+language|Language|மொழி|भाषा
+mathematics|Mathematics|கணிதம்|गणित
+geography|Our World|நம் உலகம்|हमारी दुनिया
+science|Nature|இயற்கை|प्रकृति
+art_music|Art and Music|கலையும் இசையும்|कला और संगीत
+grace_courtesy|Kindness|அன்பும் பண்பும்|शिष्टाचार
+listen|Listen|கேள்|सुनो
+stop|Stop|நிறுத்து|रुको
+watch|Watch|பார்|देखो
+back_shelf|Return|திரும்ப வை|वापस रखो
+again|Again|மீண்டும்|फिर से
+another|Another|இன்னொன்று|एक और
+try_real|In real life|நிஜத்தில்|असल में
+finished|You've finished exploring this. Would you like to try something in the real world?|இதை ஆராய்ந்துவிட்டாய். நிஜ உலகில் ஏதாவது செய்து பார்க்கலாமா?|तुमने इसे देख लिया। क्या असली दुनिया में कुछ करना चाहोगे?
+look_again|Take another look.|இன்னொரு முறை பார்.|एक बार फिर देखो।
+see_how|Would you like to see how?|எப்படி என்று பார்க்கலாமா?|क्या देखना चाहोगे कैसे?
+try_piece|You can try a different piece.|வேறொரு துண்டை முயலலாம்.|कोई और टुकड़ा आज़मा सकते हो।
+this_is|This is|இது|यह है
+show_me|Can you show me|எங்கே காட்டு|दिखाओ
+what_is|What is this?|இது என்ன?|यह क्या है?
+name_it|Hear names|பெயர் கேள்|नाम सुनो
+find_it|Find it|கண்டுபிடி|ढूँढो
+say_it|Say it|நீ சொல்|तुम बोलो
+i_said_it|Hear the answer|பதிலைக் கேள்|जवाब सुनो
+continue_work|Carry on|தொடர்|जारी रखो
+suggestions|You might like|உனக்குப் பிடிக்கலாம்|शायद पसंद आए
+stories|Stories|கதைகள்|कहानियाँ
+my_work|My pictures|என் படங்கள்|मेरे चित्र
+no_pictures|Your saved pictures will rest here.|நீ சேமித்த படங்கள் இங்கே இருக்கும்.|तुम्हारे सहेजे चित्र यहाँ रहेंगे।
+nothing_yet|When you use something, it will be here to find again.|நீ பயன்படுத்தியது இங்கே மீண்டும் கிடைக்கும்.|जो तुम इस्तेमाल करोगे, वह यहाँ फिर मिलेगा।
+who|Who is here?|யார் வந்திருக்கிறார்?|कौन आया है?
+grown_ups|Grown-ups|பெரியவர்கள்|बड़ों के लिए
+save|Keep|சேமி|सहेजो
+clear|New paper|புதிய தாள்|नया काग़ज़
+undo|Undo|செயல்தவிர்|वापस लो
+play|Play|இசை|बजाओ
+done|Done|முடிந்தது|हो गया
+next|Next|அடுத்து|आगे
+back|Back|பின்|पीछे
+start|Begin|தொடங்கு|शुरू
+breathe|Breathing|மூச்சு|साँस
+flower_breath|Flower breathing|பூ மூச்சு|फूल वाली साँस
+breathe_in|Breathe in|மூச்சை இழு|साँस अंदर
+breathe_out|Breathe out|மூச்சை விடு|साँस बाहर
+sounds|Quiet sounds|அமைதியான ஒலிகள்|शांत आवाज़ें
+rain_s|Rain|மழை|बारिश
+birds_s|Birds|பறவைகள்|पक्षी
+ocean_s|Sea|கடல்|समुद्र
+watching|Watching|கவனித்தல்|देखना
+watch_leaf|Watch the leaves fall.|இலைகள் விழுவதைப் பார்.|पत्तों को गिरते देखो।
+feelings|Feelings|உணர்வுகள்|भावनाएँ
+feel_happy|Happy can feel warm and light. You might want to share it.|மகிழ்ச்சி இதமாக இருக்கும். பகிர விரும்பலாம்.|खुशी हल्की और गरम लगती है। बाँटने का मन हो सकता है।
+feel_sad|Sad can feel heavy. It is all right to cry. Someone can sit with you.|சோகம் கனமாக இருக்கலாம். அழலாம். ஒருவர் உன்னுடன் அமரலாம்.|उदासी भारी लग सकती है। रोना ठीक है। कोई पास बैठ सकता है।
+feel_angry|Angry can feel hot. You can press your feet on the floor and breathe.|கோபம் சூடாக இருக்கலாம். பாதங்களைத் தரையில் அழுத்தி மூச்சு விடு.|गुस्सा गरम लग सकता है। पैर ज़मीन पर दबाओ और साँस लो।
+feel_worried|Worried can feel fluttery. You can tell someone you trust.|கவலை படபடப்பாக இருக்கலாம். நம்பும் ஒருவரிடம் சொல்லலாம்.|चिंता में घबराहट हो सकती है। भरोसे वाले को बता सकते हो।
+feel_calm|Calm can feel slow and soft, like still water.|அமைதி மெதுவாக இருக்கும், அசையாத நீர் போல.|शांति धीमी और नरम लगती है, ठहरे पानी जैसी।
+feel_surprised|Surprised can feel sudden. It may become another feeling soon.|ஆச்சரியம் திடீரென வரும். விரைவில் வேறு உணர்வாக மாறலாம்.|हैरानी अचानक आती है। जल्द कोई और भावना बन सकती है।
+stretch|Stretching|உடல் நீட்டல்|शरीर तानना
+stretch1|Stand tall like a tree. Reach up.|மரம் போல நில். கைகளை மேலே நீட்டு.|पेड़ जैसे खड़े हो। हाथ ऊपर करो।
+stretch2|Open your arms like wings.|சிறகுகள் போலக் கைகளை விரி.|पंखों जैसे बाँहें फैलाओ।
+stretch3|Curl up small like a seed.|விதை போலச் சுருண்டு கொள்.|बीज जैसे सिमट जाओ।
+stretch4|Sway slowly like grass.|புல் போல மெதுவாக அசை.|घास जैसे धीरे झूमो।
+silence|The quiet game|அமைதி விளையாட்டு|मौन का खेल
+silence_say|Sit still. Listen. What can you hear? Stop whenever you like.|அசையாமல் இரு. கேள். என்ன கேட்கிறது? எப்போது வேண்டுமானாலும் நிறுத்து.|स्थिर बैठो। सुनो। क्या सुनाई देता है? जब चाहो रुको।
+calm_stories|Calm stories|அமைதிக் கதைகள்|शांत कहानियाँ
+think_float|It will float|மிதக்கும்|तैरेगा
+think_sink|It will sink|மூழ்கும்|डूबेगा
+think_pull|It will be pulled|ஈர்க்கும்|खिंचेगा
+think_stay|It will stay|ஈர்க்காது|नहीं खिंचेगा
+test_it|Try it|முயன்று பார்|करके देखो
+it_floated|It floats.|இது மிதக்கிறது.|यह तैरता है।
+it_sank|It sinks.|இது மூழ்குகிறது.|यह डूबता है।
+it_pulled|The magnet pulls it.|காந்தம் இதை ஈர்க்கிறது.|चुंबक इसे खींचता है।
+it_stayed|The magnet does not pull it.|காந்தம் இதை ஈர்க்கவில்லை.|चुंबक इसे नहीं खींचता।
+hour_oclock|o'clock|மணி|बजे
+new_moon|New moon|அமாவாசை|अमावस्या
+crescent|Crescent|பிறை நிலா|हँसिया चाँद
+half_moon|Half moon|அரை நிலா|आधा चाँद
+gibbous|Nearly full|வளர்ந்த நிலா|लगभग पूरा चाँद
+full_moon|Full moon|பௌர்ணமி|पूर्णिमा
+day|Day|பகல்|दिन
+night|Night|இரவு|रात
+tray|tray|தட்டு|ट्रे
+picked|picked up|எடுத்தது|उठाया
+placed|placed|வைத்தது|रखा
+place|place|இடம்|जगह
+g_need|What you need|தேவையானவை|क्या चाहिए
+g_prepare|Get ready|தயார் செய்|तैयारी
+g_show|Show, slowly|மெதுவாகக் காட்டு|धीरे दिखाओ
+g_explore|Let the child explore|குழந்தை ஆராயட்டும்|बच्चे को करने दो
+g_safety|Safety|பாதுகாப்பு|सुरक्षा
+g_adult|Grown-up|பெரியவர்|बड़े
+g_next|Another day|இன்னொரு நாள்|किसी और दिन
+sup_T|Do this together|சேர்ந்து செய்யுங்கள்|साथ में करें
+sup_N|Stay nearby|அருகில் இருங்கள்|पास रहें
+sup_A|Be in the same home|வீட்டில் இருங்கள்|घर में रहें
+c_home|Home|வீடு|घर
+c_kitchen|Kitchen|சமையலறை|रसोई
+c_gardening|Gardening|தோட்டம்|बाग़बानी
+c_nature|Nature walks|இயற்கை நடை|प्रकृति की सैर
+c_outdoor|Outdoors|வெளியே|बाहर
+c_art|Art and craft|கலை|कला
+c_practical_maths|Everyday maths|அன்றாடக் கணிதம்|रोज़ का गणित
+c_language|Words|சொற்கள்|शब्द
+c_family|Together|குடும்பமாக|परिवार के साथ
+c_sensory|Senses|புலன்கள்|इंद्रियाँ
+t1|Choose a shelf.|ஓர் அலமாரியைத் தேர்ந்தெடு.|एक ताक चुनो।
+t2|Pick something. Touch the ear to listen.|ஒன்றை எடு. கேட்க காதைத் தொடு.|कुछ उठाओ। सुनने के लिए कान छुओ।
+t3|Work as long as you like. Do it again if you wish.|விரும்பும் வரை செய். வேண்டுமானால் மீண்டும் செய்.|जितना चाहो करो। चाहो तो फिर करो।
+t4|Put it back on its shelf when you finish.|முடிந்ததும் அலமாரியில் திரும்ப வை.|पूरा होने पर ताक पर वापस रखो।
+speak|Speak|பேசு|बोलो
+listening_now|Listening…|கேட்கிறது…|सुन रहा है…
+not_heard|I didn't catch that. You can touch instead.|புரியவில்லை. தொட்டும் செய்யலாம்.|समझ नहीं आया। छूकर भी कर सकते हो।
+rest_time|This is a good place to stop for now.|இப்போதைக்கு இங்கே நிறுத்தலாம்.|अभी यहाँ रुकना अच्छा रहेगा।
+left_over|Look: some are left.|பார்: சில மீதம் உள்ளன.|देखो: कुछ बचे हैं।

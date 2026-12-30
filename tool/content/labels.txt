@@ -1,0 +1,43 @@
+circle|circle|வட்டம்|वृत्त
+square|square|சதுரம்|वर्ग
+triangle|triangle|முக்கோணம்|त्रिभुज
+rectangle|rectangle|செவ்வகம்|आयत
+pentagon|pentagon|ஐங்கோணம்|पंचभुज
+hexagon|hexagon|அறுகோணம்|षट्भुज
+oval|oval|நீள்வட்டம்|अंडाकार
+rhombus|rhombus|சாய்சதுரம்|समचतुर्भुज
+red|red|சிவப்பு|लाल
+yellow|yellow|மஞ்சள்|पीला
+blue|blue|நீலம்|नीला
+green|green|பச்சை|हरा
+orangec|orange|ஆரஞ்சு நிறம்|नारंगी
+purple|purple|ஊதா|बैंगनी
+brown|brown|பழுப்பு|भूरा
+pink|pink|இளஞ்சிவப்பு|गुलाबी
+white|white|வெள்ளை|सफ़ेद
+black|black|கருப்பு|काला
+africa|Africa|ஆப்பிரிக்கா|अफ़्रीका
+asia|Asia|ஆசியா|एशिया
+europe|Europe|ஐரோப்பா|यूरोप
+north_america|North America|வட அமெரிக்கா|उत्तरी अमेरिका
+south_america|South America|தென் அமெரிக்கா|दक्षिणी अमेरिका
+oceania|Australia and Oceania|ஆஸ்திரேலியா, ஓசியானியா|ऑस्ट्रेलिया और ओशिआनिया
+antarctica|Antarctica|அண்டார்டிகா|अंटार्कटिका
+big|big|பெரியது|बड़ा
+small|small|சிறியது|छोटा
+tall|tall|உயரம்|ऊँचा
+short|short|குட்டை|छोटा
+thick|thick|தடிமன்|मोटा
+thin|thin|மெல்லியது|पतला
+loud|loud|சத்தமான|तेज़
+soft|soft|மெதுவான|धीमा
+high|high|உச்ச ஒலி|ऊँचा सुर
+low|low|தாழ் ஒலி|नीचा सुर
+more|more|அதிகம்|ज़्यादा
+fewer|fewer|குறைவு|कम
+even|in pairs|ஜோடியாக|जोड़े में
+odd|one left over|ஒன்று மீதம்|एक बचा
+root|root|வேர்|जड़
+stem|stem|தண்டு|तना
+pleaf|leaf|இலை|पत्ती
+pflower|flower|பூ|फूल

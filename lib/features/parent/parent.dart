@@ -10,6 +10,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:share_plus/share_plus.dart';
 
+import '../../core/audio/audio.dart';
 import '../../app/state.dart';
 import '../../core/database/database.dart';
 import '../../core/privacy/documents.dart';
@@ -596,6 +597,7 @@ class SoundPage extends ConsumerWidget {
       ValueListenableBuilder(
           valueListenable: audio.voiceMissing,
           builder: (_, m, _) => m == null ? const SizedBox(height: 12) : Padding(padding: const EdgeInsets.symmetric(vertical: 12), child: Text('This device has no ${languages[lang]} voice. Words stay on screen. You can add the voice in your device’s text-to-speech settings.', style: TextStyle(color: Theme.of(context).colorScheme.error)))),
+      VoiceChooser(audio: audio, chosen: {for (final l in languages.keys) l: prefs['tts.$l']}, onChosen: (l, id) => set('tts.$l', id)),
       _p(context, 'Words are spoken by your device’s own voice. For letter sounds, your own voice is better: say the sound, not the letter name.'),
       const Divider(),
       SwitchListTile(
@@ -619,6 +621,77 @@ class SoundPage extends ConsumerWidget {
           await set('voice.on', v ? '1' : '0');
         },
       ),
+    ]);
+  }
+}
+
+/// The voices installed on this device for each language. Choosing one plays it.
+class VoiceChooser extends StatefulWidget {
+  const VoiceChooser({super.key, required this.audio, required this.chosen, required this.onChosen});
+  final AudioService audio;
+  final Map<String, String?> chosen;
+  final Future<void> Function(String lang, String id) onChosen;
+  @override
+  State<VoiceChooser> createState() => _VoiceChooserState();
+}
+
+class _VoiceChooserState extends State<VoiceChooser> {
+  static const _sample = {'en': 'Hello. Let us pour the water slowly.', 'ta': 'வணக்கம். மெதுவாகத் தண்ணீர் ஊற்றலாம்.', 'hi': 'नमस्ते। चलो, धीरे से पानी डालें।'};
+  static const _regions = {'IN': 'India', 'US': 'United States', 'GB': 'United Kingdom', 'AU': 'Australia', 'IE': 'Ireland', 'ZA': 'South Africa', 'LK': 'Sri Lanka', 'SG': 'Singapore', 'MY': 'Malaysia'};
+  Map<String, List<DeviceVoice>> _voices = const {};
+  late final AppLifecycleListener _life;
+
+  @override
+  void initState() {
+    super.initState();
+    _load();
+    _life = AppLifecycleListener(onResume: _load); // a voice may have been downloaded meanwhile
+  }
+
+  @override
+  void dispose() {
+    _life.dispose();
+    super.dispose();
+  }
+
+  Future<void> _load() async {
+    final v = {for (final l in languages.keys) l: await widget.audio.voices(l)};
+    if (mounted) setState(() => _voices = v);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    if (_voices.values.every((v) => v.isEmpty)) return const SizedBox.shrink();
+    final ios = Theme.of(context).platform == TargetPlatform.iOS;
+    return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      for (final MapEntry(key: l, value: all) in _voices.entries)
+        if (all.isNotEmpty) ...[
+          Padding(padding: const EdgeInsets.only(top: 12), child: Text('${languages[l]} voice', style: Theme.of(context).textTheme.titleMedium)),
+          RadioGroup<String>(
+            groupValue: all.any((v) => v.id == widget.chosen[l]) ? widget.chosen[l] : all.first.id,
+            onChanged: (id) async {
+              if (id == null) return;
+              await widget.onChosen(l, id);
+              widget.audio.chosen[l] = id;
+              await widget.audio.speak(_sample[l]!, l);
+            },
+            child: Column(children: [
+              for (final (i, v) in all.take(8).indexed)
+                RadioListTile<String>(
+                  contentPadding: EdgeInsets.zero,
+                  value: v.id,
+                  title: Text(v.name.isEmpty ? 'Voice ${i + 1}' : v.name),
+                  subtitle: Text([_regions[v.region] ?? v.region, if (v.natural) 'more natural'].join(' · ')),
+                ),
+            ]),
+          ),
+        ],
+      const SizedBox(height: 8),
+      _p(
+          context,
+          ios
+              ? 'For a more natural voice, open the iPhone or iPad Settings, then Accessibility, Read & Speak (or Spoken Content), Voices. Download one marked Enhanced or Premium. It then appears here and is used first.'
+              : 'More voices can be added in the device settings, under Text-to-speech.'),
     ]);
   }
 }

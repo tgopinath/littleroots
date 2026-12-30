@@ -2,7 +2,7 @@
 
 **Name** LittleRoots, one word, capital L and R. **Line** Grow naturally. Learn independently. **Publisher** BanianTree.
 
-**Mark.** Two leaves, two greens, above three roots: what shows and what grows unseen. Leave clear space of one leaf's width. Never add a face, tilt it, outline it, place it on a photo, or show the leaves without the roots.
+**Mark.** A bright sprout whose roots grow into a heart: what shows, and the care underneath. Made with ChatGPT on 2026-12-30; source `tool/assets/logo.png`. App icons sit on sky `BFE3F2`; inside the app it sits on cream. Leave clear space of one leaf's width. Never add a face, tilt it, outline it, place it on a photo, or show the leaves without the roots.
 
 | File | Use |
 |---|---|

@@ -18,6 +18,9 @@ final audioProvider = Provider<AudioService>((ref) {
   void apply(Map<String, String> p) {
     double d(String k, double v) => double.tryParse(p[k] ?? '') ?? v;
     a.narration = d('vol.narration', 1);
+    a.chosen
+      ..clear()
+      ..addAll({for (final l in const ['en', 'ta', 'hi']) if ((p['tts.$l'] ?? '').isNotEmpty) l: p['tts.$l']!});
     a.effects = d('vol.effects', .7);
     a.ambient = d('vol.ambient', .6);
   }

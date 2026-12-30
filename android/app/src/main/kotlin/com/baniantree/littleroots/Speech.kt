@@ -21,15 +21,17 @@ class Speech(private val context: Context, messenger: BinaryMessenger) : MethodC
     private val main = Handler(Looper.getMainLooper())
     private var tts: TextToSpeech? = null
     private var ready = false
-    private var afterStart: (() -> Unit)? = null
+    private val waiting = mutableListOf<Pair<() -> Unit, () -> Unit>>()
     private var open: Pair<String, MethodChannel.Result>? = null
     private var count = 0
 
     override fun onMethodCall(call: MethodCall, result: MethodChannel.Result) {
         when (call.method) {
             "speak" -> speak(call, result)
+            "voices" -> whenReady({ result.success(emptyList<Any>()) }) {
+                result.success(tts?.let { voices(it, locale(call)) }.orEmpty().map { mapOf("id" to it.name, "name" to "", "region" to it.locale.country, "natural" to (it.quality >= Voice.QUALITY_HIGH)) })
+            }
             "stop" -> {
-                afterStart = null
                 tts?.stop()
                 finish("stopped")
                 result.success(null)
@@ -42,22 +44,28 @@ class Speech(private val context: Context, messenger: BinaryMessenger) : MethodC
         finish("stopped")
         val id = "u${++count}"
         open = id to result
-        val work = { start(id, call) }
+        whenReady({ finish("missing", id) }) { if (open?.first == id) start(id, call) }
+    }
+
+    private fun locale(call: MethodCall) = Locale.forLanguageTag(call.argument<String>("lang") ?: "en-IN")
+
+    /** The engine starts once, on first use. */
+    private fun whenReady(failed: () -> Unit, work: () -> Unit) {
         if (ready) return work()
-        afterStart = work
+        waiting += work to failed
         if (tts == null) {
             tts = TextToSpeech(context) { status ->
                 main.post {
-                    val next = afterStart
-                    afterStart = null
+                    val next = waiting.toList()
+                    waiting.clear()
                     if (status == TextToSpeech.SUCCESS) {
                         ready = true
                         tts?.setOnUtteranceProgressListener(listener)
-                        next?.invoke()
+                        next.forEach { it.first() }
                     } else {
                         tts?.shutdown()
                         tts = null
-                        finish("missing")
+                        next.forEach { it.second() }
                     }
                 }
             }
@@ -66,18 +74,20 @@ class Speech(private val context: Context, messenger: BinaryMessenger) : MethodC
 
     private fun start(id: String, call: MethodCall) {
         val engine = tts ?: return finish("missing", id)
-        val voice = voiceFor(engine, Locale.forLanguageTag(call.argument<String>("lang") ?: "en-IN")) ?: return finish("missing", id)
+        val all = voices(engine, locale(call))
+        val voice = all.firstOrNull { it.name == call.argument<String>("voice") } ?: all.firstOrNull() ?: return finish("missing", id)
         engine.voice = voice
         engine.setSpeechRate((call.argument<Double>("rate") ?: 1.0).toFloat())
         val extra = Bundle().apply { putFloat(TextToSpeech.Engine.KEY_PARAM_VOLUME, (call.argument<Double>("volume") ?: 1.0).toFloat()) }
         if (engine.speak(call.argument<String>("text") ?: "", TextToSpeech.QUEUE_FLUSH, extra, id) != TextToSpeech.SUCCESS) finish("missing", id)
     }
 
-    private fun voiceFor(engine: TextToSpeech, want: Locale): Voice? {
+    /** Installed voices for the language, best first. */
+    private fun voices(engine: TextToSpeech, want: Locale): List<Voice> {
         val here = runCatching { engine.voices }.getOrNull().orEmpty().filter {
             it.locale.language == want.language && !it.isNetworkConnectionRequired && TextToSpeech.Engine.KEY_FEATURE_NOT_INSTALLED !in it.features.orEmpty()
         }
-        return here.sortedWith(compareByDescending<Voice> { it.locale.country == want.country }.thenByDescending { it.quality }.thenBy { it.name }).firstOrNull()
+        return here.sortedWith(compareByDescending<Voice> { it.locale.country == want.country }.thenByDescending { it.quality }.thenBy { it.name })
     }
 
     private val listener = object : UtteranceProgressListener() {
@@ -100,7 +110,7 @@ class Speech(private val context: Context, messenger: BinaryMessenger) : MethodC
 
     fun close() {
         channel.setMethodCallHandler(null)
-        afterStart = null
+        waiting.clear()
         tts?.shutdown()
         tts = null
     }

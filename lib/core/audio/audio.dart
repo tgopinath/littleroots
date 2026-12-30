@@ -4,6 +4,9 @@ import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
+/// One voice installed on this device. [natural] marks the larger, more lifelike ones.
+typedef DeviceVoice = ({String id, String name, String region, bool natural});
+
 /// Interaction sounds, one ambient loop and narration, each with its own volume. Nothing plays unless the child asks.
 class AudioService {
   AudioService({this.enabled = true});
@@ -11,6 +14,8 @@ class AudioService {
   /// False in tests, where no platform plugins exist.
   final bool enabled;
   double effects = .7, ambient = .6, narration = 1, rate = .85;
+  /// The voice a grown-up chose for each language. Without one, the device side picks the best it has.
+  final chosen = <String, String>{};
   final caption = ValueNotifier<String?>(null);
   final loopName = ValueNotifier<String?>(null);
   final voiceMissing = ValueNotifier<String?>(null);
@@ -73,7 +78,7 @@ class AudioService {
         await p.onPlayerComplete.first.timeout(const Duration(seconds: 30), onTimeout: () {});
         await p.dispose();
       } else {
-        final loc = _locale[lang] ?? lang, how = await _voice.invokeMethod<String>('speak', {'text': text, 'lang': loc, 'rate': rate * (slow ? .7 : 1), 'volume': narration});
+        final loc = _locale[lang] ?? lang, how = await _voice.invokeMethod<String>('speak', {'text': text, 'lang': loc, 'voice': chosen[lang], 'rate': rate * (slow ? .7 : 1), 'volume': narration});
         voiceMissing.value = how == 'missing' ? loc : null;
         if (how == 'missing' && t == _ticket) await Future<void>.delayed(Duration(milliseconds: 1500 + text.length * 60)); // the caption still helps
       }
@@ -81,6 +86,18 @@ class AudioService {
       debugPrint('speak: $e');
     }
     if (t == _ticket) caption.value = null;
+  }
+
+  /// Voices installed for [lang], best first.
+  Future<List<DeviceVoice>> voices(String lang) async {
+    if (!enabled) return const [];
+    try {
+      final l = await _voice.invokeListMethod<Map<Object?, Object?>>('voices', {'lang': _locale[lang] ?? lang}) ?? const [];
+      return [for (final v in l) (id: v['id']! as String, name: v['name']! as String, region: v['region']! as String, natural: v['natural'] == true)];
+    } catch (e) {
+      debugPrint('voices: $e');
+      return const [];
+    }
   }
 
   Future<bool> _hasRecording(String k) async {

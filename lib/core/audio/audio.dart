@@ -58,6 +58,8 @@ class AudioService {
     } catch (_) {}
   }
 
+  /// A calm adult voice: a little slower and lower than the device's own setting.
+  static const _pace = .85, _pitch = .94;
   static const _locale = {'en': 'en-IN', 'ta': 'ta-IN', 'hi': 'hi-IN'};
 
   /// Speaks [text] and shows it as a caption. A recording at `assets/narration/LANG/KEY.m4a` is preferred when it exists.
@@ -78,7 +80,7 @@ class AudioService {
         await p.onPlayerComplete.first.timeout(const Duration(seconds: 30), onTimeout: () {});
         await p.dispose();
       } else {
-        final loc = _locale[lang] ?? lang, how = await _voice.invokeMethod<String>('speak', {'text': text, 'lang': loc, 'voice': chosen[lang], 'rate': rate * (slow ? .7 : 1), 'volume': narration});
+        final loc = _locale[lang] ?? lang, how = await _voice.invokeMethod<String>('speak', {'text': text, 'lang': loc, 'voice': chosen[lang], 'rate': _pace * rate * (slow ? .75 : 1), 'pitch': _pitch, 'volume': narration});
         voiceMissing.value = how == 'missing' ? loc : null;
         if (how == 'missing' && t == _ticket) await Future<void>.delayed(Duration(milliseconds: 1500 + text.length * 60)); // the caption still helps
       }

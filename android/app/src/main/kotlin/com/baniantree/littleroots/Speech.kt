@@ -78,6 +78,7 @@ class Speech(private val context: Context, messenger: BinaryMessenger) : MethodC
         val voice = all.firstOrNull { it.name == call.argument<String>("voice") } ?: all.firstOrNull() ?: return finish("missing", id)
         engine.voice = voice
         engine.setSpeechRate((call.argument<Double>("rate") ?: 1.0).toFloat())
+        engine.setPitch((call.argument<Double>("pitch") ?: 1.0).toFloat())
         val extra = Bundle().apply { putFloat(TextToSpeech.Engine.KEY_PARAM_VOLUME, (call.argument<Double>("volume") ?: 1.0).toFloat()) }
         if (engine.speak(call.argument<String>("text") ?: "", TextToSpeech.QUEUE_FLUSH, extra, id) != TextToSpeech.SUCCESS) finish("missing", id)
     }

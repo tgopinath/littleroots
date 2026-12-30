@@ -75,7 +75,7 @@ final class Speech: NSObject, AVSpeechSynthesizerDelegate {
     let u = AVSpeechUtterance(string: a["text"] as? String ?? "")
     u.voice = voice
     u.rate = AVSpeechUtteranceDefaultSpeechRate * Float(a["rate"] as? Double ?? 1)
-    u.pitchMultiplier = voice.quality == .default ? 1.08 : 1 // the small built-in voices sound flat
+    u.pitchMultiplier = Float(a["pitch"] as? Double ?? 1)
     u.volume = Float(a["volume"] as? Double ?? 1)
     open = (u, result)
     synth.speak(u)

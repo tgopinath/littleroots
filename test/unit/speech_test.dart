@@ -26,7 +26,8 @@ void main() {
     await a.speak('வணக்கம்', 'ta', slow: true);
     final arg = calls.last.arguments as Map;
     expect((arg['text'], arg['lang'], arg['volume']), ('வணக்கம்', 'ta-IN', .5));
-    expect(arg['rate'], closeTo(.85 * .7, .001));
+    expect(arg['rate'], closeTo(.85 * .85 * .75, .001));
+    expect(arg['pitch'], lessThan(1));
     expect(seen, ['வணக்கம்', null]);
     expect(a.voiceMissing.value, isNull);
   });

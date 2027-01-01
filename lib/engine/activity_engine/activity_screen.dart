@@ -116,7 +116,7 @@ class ActivityScreenState extends ConsumerState<ActivityScreen> {
   @override
   Widget build(BuildContext context) {
     final lang = ref.watch(langProvider), tr = ref.watch(trProvider), t = Theme.of(context).textTheme;
-    final cfg = a.round(lang, _round), tint = LrColors.area[a.area]!, size = MediaQuery.sizeOf(context);
+    final cfg = {...a.round(lang, _round), 'wordsLang': a.wordsLang(lang)}, tint = LrColors.area[a.area]!, size = MediaQuery.sizeOf(context);
     final l2 = ref.watch(profileProvider)?.secondLanguage, short = size.height < 480;
     final rounds = a.rounds(lang), hint = ctl.hint != null ? tr(ctl.hint!) : a.say(lang);
     final heading = Semantics(header: true, child: Text(l2 == null || l2 == lang ? a.title(lang) : '${a.title(lang)} · ${a.title(l2)}', maxLines: short ? 1 : 2, overflow: TextOverflow.ellipsis, textScaler: MediaQuery.textScalerOf(context).clamp(maxScaleFactor: short ? 1.2 : 1.6), style: t.titleLarge));

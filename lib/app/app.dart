@@ -7,6 +7,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../core/theme/tokens.dart';
 import 'router.dart';
+import '../core/lang/words.dart' hide Text;
 import 'state.dart';
 
 class LittleRootsApp extends ConsumerStatefulWidget {
@@ -44,8 +45,10 @@ class _LittleRootsAppState extends ConsumerState<LittleRootsApp> with WidgetsBin
         title: 'LittleRoots',
         debugShowCheckedModeBanner: false,
         theme: buildTheme(highContrast: ref.watch(accessProvider).contrast),
-        locale: Locale(ref.watch(langProvider)),
-        supportedLocales: const [Locale('en'), Locale('ta'), Locale('hi')],
+        locale: Locale(Words.current = ref.watch(langProvider)),
+        // The room keeps its layout in every language, Arabic too.
+        builder: (_, child) => Directionality(textDirection: TextDirection.ltr, child: child!),
+        supportedLocales: [for (final l in languages.keys) Locale(l)],
         localizationsDelegates: const [GlobalMaterialLocalizations.delegate, GlobalWidgetsLocalizations.delegate, GlobalCupertinoLocalizations.delegate],
         routerConfig: _router,
       );

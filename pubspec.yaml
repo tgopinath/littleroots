@@ -38,6 +38,7 @@ flutter:
   assets:
     - assets/content/
     - assets/translations/
+    - assets/lang/
     - assets/objects/
     - assets/audio/
     - assets/brand/

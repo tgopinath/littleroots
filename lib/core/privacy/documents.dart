@@ -1,6 +1,7 @@
 import 'package:go_router/go_router.dart';
-import 'package:material_ui/material_ui.dart';
+import 'package:material_ui/material_ui.dart' hide Text;
 
+import '../lang/words.dart';
 /// Draft legal text. A lawyer has to review it before release; see docs/12_MILESTONES.md.
 class LegalDocument {
   const LegalDocument(this.id, this.title, this.version, this.sections);

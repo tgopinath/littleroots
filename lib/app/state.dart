@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 import '../core/audio/audio.dart';
 import '../core/database/database.dart';
 import '../engine/activity_engine/content.dart';
+import '../core/lang/words.dart' hide Text;
 import '../engine/activity_engine/definition.dart';
 
 /// Until store products exist every activity is open. Store builds pass --dart-define=LR_FULL_LIBRARY=false.
@@ -20,7 +21,7 @@ final audioProvider = Provider<AudioService>((ref) {
     a.narration = d('vol.narration', 1);
     a.chosen
       ..clear()
-      ..addAll({for (final l in const ['en', 'ta', 'hi']) if ((p['tts.$l'] ?? '').isNotEmpty) l: p['tts.$l']!});
+      ..addAll({for (final l in languages.keys) if ((p['tts.$l'] ?? '').isNotEmpty) l: p['tts.$l']!});
     a.effects = d('vol.effects', .7);
     a.ambient = d('vol.ambient', .6);
   }
@@ -67,10 +68,10 @@ class Access {
 }
 
 final accessProvider = Provider<Access>((ref) => Access.parse(ref.watch(profileProvider)?.access));
-final langProvider = Provider<String>((ref) => ref.watch(profileProvider)?.language ?? ref.watch(prefsProvider)['lang'] ?? 'en');
+final langProvider = Provider<String>((ref) => ref.watch(profileProvider)?.language ?? ref.watch(prefsProvider)['lang'] ?? deviceLanguage());
 final trProvider = Provider<String Function(String)>((ref) {
   final c = ref.watch(contentProvider), l = ref.watch(langProvider);
-  return (k) => c.strings[l]?[k] ?? c.strings['en']?[k] ?? k;
+  return (k) => c.strings[l]?[k] ?? (c.strings['en']?[k] == null ? k : Words.of(l, c.strings['en']![k]!));
 });
 
 final entitledProvider = StreamProvider<bool>((ref) => ref.watch(dbProvider).watchEntitled());

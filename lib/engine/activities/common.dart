@@ -20,7 +20,7 @@ abstract class ActivityBody extends ConsumerStatefulWidget {
 abstract class ActivityBodyState<T extends ActivityBody> extends ConsumerState<T> {
   Map<String, dynamic> get cfg => widget.config;
   ActivityController get ctl => widget.controller;
-  String get lang => ref.read(langProvider);
+  String get lang => cfg['wordsLang'] as String? ?? ref.read(langProvider);
   String tr(String k) => ref.read(trProvider)(k);
   void sound(String n, {double gain = 1}) => ref.read(audioProvider).play(n, gain: gain);
   Future<void> say(String s, {String? l, String? key, bool slow = false}) => ref.read(audioProvider).speak(s, l ?? lang, key: key, slow: slow);

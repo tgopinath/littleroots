@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:crypto/crypto.dart';
 import 'package:flutter/services.dart';
 
+import '../../core/lang/words.dart' show Words;
 import 'definition.dart';
 
 /// All bundled learning content. Data only: nothing here is ever executed.
@@ -26,6 +27,7 @@ class Content {
   static Future<Content> load(AssetBundle b) async {
     Future<dynamic> j(String p) async => jsonDecode(await b.loadString('assets/$p', cache: false));
     final c = Content._();
+    await Words.load(b);
     final (acts, rw, st, ob, sk, co, pg, en, ta, hi) = await (
       j('content/activities.json'), j('content/real_world.json'), j('content/stories.json'), j('content/objects.json'), j('content/strokes.json'),
       j('content/continents.json'), j('content/guide.json'), j('translations/en.json'), //

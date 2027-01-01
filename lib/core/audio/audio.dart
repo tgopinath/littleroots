@@ -60,7 +60,10 @@ class AudioService {
 
   /// A calm adult voice: a little slower and lower than the device's own setting.
   static const _pace = .85, _pitch = .94;
-  static const _locale = {'en': 'en-IN', 'ta': 'ta-IN', 'hi': 'hi-IN'};
+  static const _locale = {
+    'en': 'en-IN', 'ta': 'ta-IN', 'hi': 'hi-IN', 'zh': 'zh-CN', 'ja': 'ja-JP', 'es': 'es-MX', 'fr': 'fr-FR', 'de': 'de-DE', //
+    'pt': 'pt-BR', 'ru': 'ru-RU', 'ar': 'ar-SA', 'id': 'id-ID', 'ko': 'ko-KR',
+  };
 
   /// Speaks [text] and shows it as a caption. A recording at `assets/narration/LANG/KEY.m4a` is preferred when it exists.
   Future<void> speak(String text, String lang, {String? key, bool slow = false}) async {

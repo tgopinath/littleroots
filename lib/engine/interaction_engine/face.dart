@@ -2,6 +2,7 @@ import 'dart:math' as math;
 
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/lang/words.dart' show Words;
 import '../../core/theme/tokens.dart';
 import '../activity_engine/content.dart';
 
@@ -25,7 +26,7 @@ class Face {
   String get key => '$spec|${label?['en'] ?? ''}';
 
   String name(Content c, String lang) {
-    if (label != null) return label![lang] ?? label!['en']!;
+    if (label != null) return label![lang] ?? Words.of(lang, label!['en']!);
     final p = parts;
     String n(String id) => c.names[id]?.call(lang) ?? id.replaceAll('_', ' ');
     if (nameId != null) return n(nameId!);
@@ -37,8 +38,8 @@ class Face {
       'q' => '${p[1]} ${n(p[2])}',
       'coin' => '₹${p[1]}',
       'r' => p[1],
-      'a' => switch (lang) { 'ta' => 'ஒலி', 'hi' => 'आवाज़', _ => 'sound' },
-      'cyl' || 'bk' => switch (lang) { 'ta' => 'அளவு ${p[1]}', 'hi' => 'आकार ${p[1]}', _ => 'size ${p[1]}' },
+      'a' => switch (lang) { 'ta' => 'ஒலி', 'hi' => 'आवाज़', _ => Words.of(lang, 'sound') },
+      'cyl' || 'bk' => switch (lang) { 'ta' => 'அளவு ${p[1]}', 'hi' => 'आकार ${p[1]}', _ => Words.of(lang, 'size ${p[1]}') },
       _ => p.length > 1 ? p[1] : p[0],
     };
   }

@@ -15,7 +15,7 @@ class VoiceListener {
   /// Listens while held. On-device recognition is required: if the phone cannot do that, nothing is heard at all.
   Future<void> start(String lang, void Function(String words, bool done) heard) => _stt.listen(
         onResult: (r) => heard(r.recognizedWords, r.finalResult),
-        listenOptions: SpeechListenOptions(onDevice: true, partialResults: true, cancelOnError: true, listenFor: const Duration(seconds: 8), localeId: const {'en': 'en_IN', 'ta': 'ta_IN', 'hi': 'hi_IN'}[lang]),
+        listenOptions: SpeechListenOptions(onDevice: true, partialResults: true, cancelOnError: true, listenFor: const Duration(seconds: 8), localeId: const {'en': 'en_IN', 'ta': 'ta_IN', 'hi': 'hi_IN', 'zh': 'zh_CN', 'ja': 'ja_JP', 'es': 'es_MX', 'fr': 'fr_FR', 'de': 'de_DE', 'pt': 'pt_BR', 'ru': 'ru_RU', 'ar': 'ar_SA', 'id': 'id_ID', 'ko': 'ko_KR'}[lang]),
       );
   Future<void> stop() => _stt.stop();
 }

@@ -6,8 +6,9 @@ import 'package:drift/drift.dart' show Value;
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
-import 'package:material_ui/material_ui.dart';
-import 'package:path_provider/path_provider.dart';
+import 'package:material_ui/material_ui.dart' hide Text;
+
+import '../../core/lang/words.dart';import 'package:path_provider/path_provider.dart';
 import 'package:share_plus/share_plus.dart';
 
 import '../../core/audio/audio.dart';
@@ -94,7 +95,7 @@ class _GatePageState extends ConsumerState<GatePage> {
                   const SizedBox(height: 8),
                   Text('Please answer in numbers: ${_words[a]} times ${_words[b]}.', style: Theme.of(context).textTheme.bodyLarge),
                   const SizedBox(height: 20),
-                  TextField(controller: _c, autofocus: true, keyboardType: TextInputType.number, inputFormatters: [FilteringTextInputFormatter.digitsOnly, LengthLimitingTextInputFormatter(3)], decoration: InputDecoration(labelText: 'Answer', errorText: _error), onSubmitted: (_) => _check()),
+                  TextField(controller: _c, autofocus: true, keyboardType: TextInputType.number, inputFormatters: [FilteringTextInputFormatter.digitsOnly, LengthLimitingTextInputFormatter(3)], decoration: InputDecoration(labelText: Words.tr('Answer'), errorText: _error == null ? null : Words.tr(_error!)), onSubmitted: (_) => _check()),
                   const SizedBox(height: 16),
                   FilledButton(onPressed: _check, child: const Text('Open')),
                 ]),
@@ -185,7 +186,7 @@ class ParentHome extends ConsumerWidget {
   const ParentHome({super.key});
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final t = Theme.of(context).textTheme, c = ref.watch(contentProvider), p = ref.watch(profileProvider), tr = ref.watch(trProvider);
+    final t = Theme.of(context).textTheme, c = ref.watch(contentProvider), p = ref.watch(profileProvider), tr = ref.watch(trProvider), lang = ref.watch(langProvider);
     final all = ref.watch(sessionsProvider).value ?? const <ActivitySession>[];
     final week = all.where((s) => DateTime.now().toUtc().difference(s.startedAt).inDays < 7).toList();
     final byArea = <String, int>{}, times = <String, int>{};
@@ -197,7 +198,7 @@ class ParentHome extends ConsumerWidget {
     }
     final most = times.entries.toList()..sort((a, b) => b.value.compareTo(a.value));
     final shelves = byArea.entries.toList()..sort((a, b) => b.value.compareTo(a.value));
-    final picks = p == null || !p.recommendations ? const <({ActivityDefinition activity, String why})>[] : recommend(c, all, ageGroup: p.ageGroup, lang: 'en', full: ref.watch(fullLibraryProvider), count: 3);
+    final picks = p == null || !p.recommendations ? const <({ActivityDefinition activity, String why})>[] : recommend(c, all, ageGroup: p.ageGroup, lang: lang, full: ref.watch(fullLibraryProvider), count: 3);
     Widget link(IconData i, String title, String sub, String to) => ListTile(contentPadding: const EdgeInsets.symmetric(horizontal: 16), leading: Icon(i, color: Theme.of(context).colorScheme.primary), title: Text(title), subtitle: Text(sub), trailing: const Icon(Icons.chevron_right_rounded), onTap: () => context.go('/parent/$to'));
     Widget group(String h, List<Widget> l) => Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [_h(context, h), Card(clipBehavior: Clip.antiAlias, child: Column(children: l)), const SizedBox(height: 8)]);
     final overview = Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
@@ -205,7 +206,7 @@ class ParentHome extends ConsumerWidget {
         Row(children: [
           Container(width: 64, height: 64, padding: const EdgeInsets.all(8), decoration: const BoxDecoration(color: Colors.white, shape: BoxShape.circle), child: ObjectImage(p.avatar)),
           const SizedBox(width: 14),
-          Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [Text(p.nickname, style: t.titleLarge), Text('${p.ageGroup.replaceAll('-', ' to ')} years · ${languages[p.language]}', style: t.bodySmall)])),
+          Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [TypedText(p.nickname, style: t.titleLarge), Text('${p.ageGroup.replaceAll('-', ' to ')} years · ${languages[p.language]}', style: t.bodySmall)])),
         ]),
       const SizedBox(height: 14),
       Card(
@@ -217,10 +218,10 @@ class ParentHome extends ConsumerWidget {
             if (week.isEmpty)
               Text('Nothing yet. What your child chooses will appear here as a plain record, without marks or scores.', style: t.bodyMedium)
             else ...[
-              Text('Chose: ${most.take(3).map((e) => '${c.activity(e.key)!.title('en')}${e.value > 1 ? ' (${e.value} times)' : ''}').join(', ')}', style: t.bodyMedium),
+              Text('Chose: ${most.take(3).map((e) => '${c.activity(e.key)!.title(lang)}${e.value > 1 ? ' (${e.value} times)' : ''}').join(', ')}', style: t.bodyMedium),
               const SizedBox(height: 6),
-              Text('Shelves visited: ${shelves.map((e) => c.strings['en']![e.key]).join(', ')}', style: t.bodyMedium),
-              if (most.first.value >= 3) Padding(padding: const EdgeInsets.only(top: 10), child: Text('Repeating is often how a child masters something. There is no need to move on from ${c.activity(most.first.key)!.title('en')}.', style: t.bodySmall)),
+              Text('Shelves visited: ${shelves.map((e) => tr(e.key)).join(', ')}', style: t.bodyMedium),
+              if (most.first.value >= 3) Padding(padding: const EdgeInsets.only(top: 10), child: Text('Repeating is often how a child masters something. There is no need to move on from ${c.activity(most.first.key)!.title(lang)}.', style: t.bodySmall)),
             ],
           ]),
         ),
@@ -229,7 +230,7 @@ class ParentHome extends ConsumerWidget {
         _h(context, 'You could offer'),
         Card(
           child: Column(children: [
-            for (final r in picks) ListTile(leading: const Icon(Icons.eco_outlined, color: LrColors.forest), title: Text(r.activity.title('en')), subtitle: Text('${r.why}. ${c.guides[r.activity.extension] == null ? '' : 'At home: ${c.guides[r.activity.extension]!.title('en')}'}')),
+            for (final r in picks) ListTile(leading: const Icon(Icons.eco_outlined, color: LrColors.forest), title: Text(r.activity.title(lang)), subtitle: Text('${r.why}. ${c.guides[r.activity.extension] == null ? '' : 'At home: ${c.guides[r.activity.extension]!.title(lang)}'}')),
           ]),
         ),
       ],
@@ -298,13 +299,13 @@ class ProfilesPage extends ConsumerWidget {
               child: ListTile(
                 minTileHeight: 76,
                 leading: ObjectImage(p.avatar, size: 48),
-                title: Text(p.nickname),
+                title: TypedText(p.nickname),
                 subtitle: Text('${p.ageGroup.replaceAll('-', ' to ')} years${p.id == now?.id ? ' · here now' : ''}'),
                 onTap: () => ref.read(prefsProvider.notifier).set('profile', p.id),
                 trailing: Row(mainAxisSize: MainAxisSize.min, children: [
-                  IconButton(tooltip: 'Edit ${p.nickname}', icon: const Icon(Icons.edit_outlined), onPressed: () => _edit(context, p)),
+                  IconButton(tooltip: Words.tr('Edit ${p.nickname}'), icon: const Icon(Icons.edit_outlined), onPressed: () => _edit(context, p)),
                   IconButton(
-                      tooltip: 'Remove ${p.nickname}',
+                      tooltip: Words.tr('Remove ${p.nickname}'),
                       icon: const Icon(Icons.delete_outline_rounded),
                       onPressed: () async {
                         if (!await _confirm(context, 'Remove ${p.nickname}?', 'Their record, notes and pictures will be deleted from this device. This cannot be undone.', 'Remove')) return;
@@ -349,7 +350,7 @@ class _ProfileFormState extends ConsumerState<ProfileForm> {
   Widget build(BuildContext context) => SingleChildScrollView(
         padding: EdgeInsets.fromLTRB(24, 0, 24, 24 + MediaQuery.viewInsetsOf(context).bottom),
         child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-          TextField(controller: _name, maxLength: 24, textCapitalization: TextCapitalization.words, autocorrect: false, decoration: const InputDecoration(labelText: 'A name to call them'), onChanged: (_) => setState(() {})),
+          TextField(controller: _name, maxLength: 24, textCapitalization: TextCapitalization.words, autocorrect: false, decoration: InputDecoration(labelText: Words.tr('A name to call them')), onChanged: (_) => setState(() {})),
           _h(context, 'Picture'),
           AvatarPicker(value: _avatar, onChanged: (v) => setState(() => _avatar = v)),
           _h(context, 'Age'),
@@ -366,7 +367,7 @@ class HistoryPage extends ConsumerWidget {
   const HistoryPage({super.key});
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final c = ref.watch(contentProvider), all = ref.watch(sessionsProvider).value ?? const [], p = ref.watch(profileProvider);
+    final c = ref.watch(contentProvider), all = ref.watch(sessionsProvider).value ?? const [], p = ref.watch(profileProvider), lang = ref.watch(langProvider);
     String? last;
     return ParentPage(title: 'What was used', children: [
       _p(context, 'What was chosen and for how long. The app does not record mistakes or give marks.'),
@@ -375,7 +376,7 @@ class HistoryPage extends ConsumerWidget {
         if (_day(s.startedAt) != last) _h(context, last = _day(s.startedAt)),
         ListTile(
           contentPadding: EdgeInsets.zero,
-          title: Text(c.activity(s.activityId)?.title('en') ?? s.activityId),
+          title: Text(c.activity(s.activityId)?.title(lang) ?? s.activityId),
           subtitle: Text([
             s.seconds < 60 ? 'Under a minute' : '${(s.seconds / 60).round()} min',
             if (s.repeats > 0) 'repeated ${s.repeats} ${s.repeats == 1 ? 'time' : 'times'}',
@@ -425,7 +426,7 @@ class _NotesPageState extends ConsumerState<NotesPage> {
               })),
       ]),
       const SizedBox(height: 10),
-      TextField(controller: _c, minLines: 3, maxLines: 8, maxLength: 1000, decoration: const InputDecoration(labelText: 'Today I noticed'), onChanged: (_) => setState(() {})),
+      TextField(controller: _c, minLines: 3, maxLines: 8, maxLength: 1000, decoration: InputDecoration(labelText: Words.tr('Today I noticed')), onChanged: (_) => setState(() {})),
       FilledButton(
           onPressed: p == null || _c.text.trim().isEmpty
               ? null
@@ -439,10 +440,10 @@ class _NotesPageState extends ConsumerState<NotesPage> {
         Card(
           margin: const EdgeInsets.only(bottom: 10),
           child: ListTile(
-            title: Text(n.body),
+            title: TypedText(n.body),
             subtitle: Text(_day(n.createdAt)),
             trailing: IconButton(
-                tooltip: 'Delete note',
+                tooltip: Words.tr('Delete note'),
                 icon: const Icon(Icons.delete_outline_rounded),
                 onPressed: () async {
                   if (await _confirm(context, 'Delete this note?', 'This cannot be undone.', 'Delete')) await ref.read(dbProvider).deleteNote(n.id);
@@ -478,12 +479,12 @@ class PicturesPage extends ConsumerWidget {
           child: Padding(
             padding: const EdgeInsets.all(12),
             child: Row(children: [
-              SizedBox(width: 110, height: 110, child: Image.memory(c.png, cacheWidth: 330, semanticLabel: 'Picture, ${_day(c.createdAt)}')),
+              SizedBox(width: 110, height: 110, child: Image.memory(c.png, cacheWidth: 330, semanticLabel: Words.tr('Picture, ${_day(c.createdAt)}'))),
               const SizedBox(width: 14),
               Expanded(child: Text(_day(c.createdAt))),
-              Builder(builder: (b) => IconButton(tooltip: 'Share or save', icon: const Icon(Icons.ios_share_rounded), onPressed: () => _share(b, 'littleroots-picture.png', c.png, 'image/png'))),
+              Builder(builder: (b) => IconButton(tooltip: Words.tr('Share or save'), icon: const Icon(Icons.ios_share_rounded), onPressed: () => _share(b, 'littleroots-picture.png', c.png, 'image/png'))),
               IconButton(
-                  tooltip: 'Delete picture',
+                  tooltip: Words.tr('Delete picture'),
                   icon: const Icon(Icons.delete_outline_rounded),
                   onPressed: () async {
                     if (await _confirm(context, 'Delete this picture?', 'It is your child’s work. You may want to ask them first. This cannot be undone.', 'Delete')) await ref.read(dbProvider).deleteCreation(c.id);
@@ -517,13 +518,14 @@ class ParentGuidePage extends ConsumerWidget {
 }
 
 /// A plain page that prints well from the share sheet.
-String guideHtml(Iterable<RealWorldGuide> all, String Function(String) tr) {
+String guideHtml(Iterable<RealWorldGuide> all, String Function(String) tr, {String lang = 'en'}) {
+  String w(String s) => Words.of(lang, s);
   const e = HtmlEscape();
-  final b = StringBuffer('<!doctype html><html lang="en"><meta charset="utf-8"><title>LittleRoots</title><style>body{font:16px/1.5 sans-serif;max-width:42em;margin:2em auto;color:#343B32}h1{font-size:24px;margin:0}section{page-break-after:always;padding:1em 0}h2{font-size:16px;margin:1em 0 0}p,ul{margin:.2em 0}</style>');
+  final b = StringBuffer('<!doctype html><html lang="$lang"><meta charset="utf-8"><title>LittleRoots</title><style>body{font:16px/1.5 sans-serif;max-width:42em;margin:2em auto;color:#343B32}h1{font-size:24px;margin:0}section{page-break-after:always;padding:1em 0}h2{font-size:16px;margin:1em 0 0}p,ul{margin:.2em 0}</style>');
   for (final g in all) {
-    b.write('<section><h1>${e.convert(g.title('en'))}</h1><p>Ages ${g.ages}. ${e.convert(tr('sup_${g.supervision}'))}.</p><h2>What you need</h2><ul>${g.materials.map((m) => '<li>${e.convert(m)}</li>').join()}</ul>');
+    b.write('<section><h1>${e.convert(g.title(lang))}</h1><p>${e.convert(w('Ages ${g.ages}'))}. ${e.convert(tr('sup_${g.supervision}'))}.</p><h2>${e.convert(w('What you need'))}</h2><ul>${g.materials.map((m) => '<li>${e.convert(w(m))}</li>').join()}</ul>');
     for (final (h, t) in [('Get ready', g.prepare), ('Show, slowly', g.demonstrate), ('Let the child explore', g.explore), ('Safety', g.safety)]) {
-      b.write('<h2>$h</h2><p>${e.convert(t)}</p>');
+      b.write('<h2>${e.convert(w(h))}</h2><p>${e.convert(w(t))}</p>');
     }
     b.write('</section>');
   }
@@ -540,16 +542,16 @@ class _PrintPageState extends ConsumerState<PrintPage> {
   final _picked = <String>{};
   @override
   Widget build(BuildContext context) {
-    final c = ref.watch(contentProvider), en = c.strings['en']!;
+    final c = ref.watch(contentProvider), tr = ref.watch(trProvider), lang = ref.watch(langProvider);
     return ParentPage(
       title: 'Ideas to print or save',
-      action: _picked.isEmpty ? null : Builder(builder: (b) => FloatingActionButton.extended(onPressed: () => _share(b, 'littleroots-ideas.html', utf8.encode(guideHtml(_picked.map((i) => c.guides[i]!), (k) => en[k] ?? k)), 'text/html'), icon: const Icon(Icons.ios_share_rounded), label: Text('Print or save ${_picked.length}'))),
+      action: _picked.isEmpty ? null : Builder(builder: (b) => FloatingActionButton.extended(onPressed: () => _share(b, 'littleroots-ideas.html', utf8.encode(guideHtml(_picked.map((i) => c.guides[i]!), tr, lang: lang)), 'text/html'), icon: const Icon(Icons.ios_share_rounded), label: Text('Print or save ${_picked.length}'))),
       children: [
         _p(context, 'Choose some ideas, then print or save them with your device’s share menu.'),
         for (final (cat, _) in realWorldCategories) ...[
-          _h(context, en['c_$cat']!),
+          _h(context, tr('c_$cat')),
           for (final g in c.guides.values.where((g) => g.category == cat))
-            CheckboxListTile(contentPadding: EdgeInsets.zero, title: Text(g.title('en')), subtitle: Text('Ages ${g.ages}'), value: _picked.contains(g.id), onChanged: (v) => setState(() => v! ? _picked.add(g.id) : _picked.remove(g.id))),
+            CheckboxListTile(contentPadding: EdgeInsets.zero, title: Text(g.title(lang)), subtitle: Text('Ages ${g.ages}'), value: _picked.contains(g.id), onChanged: (v) => setState(() => v! ? _picked.add(g.id) : _picked.remove(g.id))),
         ],
       ],
     );
@@ -572,7 +574,7 @@ class LanguagePage extends ConsumerWidget {
       ]),
       const SizedBox(height: 16),
       _p(context, 'With a second language, each activity shows both titles and Listen speaks one after the other.'),
-      _p(context, 'Tamil and Hindi text in this version was written with care but has not yet been checked by native-speaking educators. This grown-ups’ area and the steps of the real-world ideas are in English for now.'),
+      _p(context, 'Text in languages other than English has not yet been checked by native-speaking educators. Letter and spelling activities use English words when the language has no set of its own.'),
     ]);
   }
 }
@@ -597,7 +599,7 @@ class SoundPage extends ConsumerWidget {
       ValueListenableBuilder(
           valueListenable: audio.voiceMissing,
           builder: (_, m, _) => m == null ? const SizedBox(height: 12) : Padding(padding: const EdgeInsets.symmetric(vertical: 12), child: Text('This device has no ${languages[lang]} voice. Words stay on screen. You can add the voice in your device’s text-to-speech settings.', style: TextStyle(color: Theme.of(context).colorScheme.error)))),
-      VoiceChooser(audio: audio, chosen: {for (final l in languages.keys) l: prefs['tts.$l']}, onChosen: (l, id) => set('tts.$l', id)),
+      VoiceChooser(audio: audio, chosen: {for (final l in languages.keys) l: prefs['tts.$l']}, onChosen: (l, id) => set('tts.$l', id), show: {lang, 'en', 'ta', 'hi'}, key: ValueKey('voices $lang')),
       _p(context, 'Words are spoken by your device’s own voice. For letter sounds, your own voice is better: say the sound, not the letter name.'),
       const Divider(),
       SwitchListTile(
@@ -627,7 +629,9 @@ class SoundPage extends ConsumerWidget {
 
 /// The voices installed on this device for each language. Choosing one plays it.
 class VoiceChooser extends StatefulWidget {
-  const VoiceChooser({super.key, required this.audio, required this.chosen, required this.onChosen});
+  const VoiceChooser({super.key, required this.audio, required this.chosen, required this.onChosen, this.show = const {'en', 'ta', 'hi'}});
+  /// Languages whose voices are listed.
+  final Set<String> show;
   final AudioService audio;
   final Map<String, String?> chosen;
   final Future<void> Function(String lang, String id) onChosen;
@@ -655,7 +659,7 @@ class _VoiceChooserState extends State<VoiceChooser> {
   }
 
   Future<void> _load() async {
-    final v = {for (final l in languages.keys) l: await widget.audio.voices(l)};
+    final v = {for (final l in widget.show) l: await widget.audio.voices(l)};
     if (mounted) setState(() => _voices = v);
   }
 
@@ -673,14 +677,14 @@ class _VoiceChooserState extends State<VoiceChooser> {
               if (id == null) return;
               await widget.onChosen(l, id);
               widget.audio.chosen[l] = id;
-              await widget.audio.speak(_sample[l]!, l);
+              await widget.audio.speak(_sample[l] ?? Words.of(l, _sample['en']!), l);
             },
             child: Column(children: [
               for (final (i, v) in all.take(8).indexed)
                 RadioListTile<String>(
                   contentPadding: EdgeInsets.zero,
                   value: v.id,
-                  title: Text(v.name.isEmpty ? 'Voice ${i + 1}' : v.name),
+                  title: v.name.isEmpty ? Text('Voice ${i + 1}') : TypedText(v.name),
                   subtitle: Text([_regions[v.region] ?? v.region, if (v.natural) 'more natural'].join(' · ')),
                 ),
             ]),
@@ -750,12 +754,12 @@ class _ContentPageState extends ConsumerState<ContentPage> {
 
   @override
   Widget build(BuildContext context) {
-    final c = ref.watch(contentProvider), en = c.strings['en']!;
+    final c = ref.watch(contentProvider), tr = ref.watch(trProvider);
     return ParentPage(title: 'Content on this device', children: [
       _p(context, 'Everything is included in the app and works without the internet. This version has no downloads.'),
-      for (final a in areas) ListTile(contentPadding: EdgeInsets.zero, title: Text(en[a]!), trailing: Text('${c.activities.where((x) => x.area == a).length} activities')),
-      ListTile(contentPadding: EdgeInsets.zero, title: Text(en['real_world']!), trailing: Text('${c.guides.length} ideas')),
-      ListTile(contentPadding: EdgeInsets.zero, title: Text(en['stories']!), trailing: Text('${c.stories.length}')),
+      for (final a in areas) ListTile(contentPadding: EdgeInsets.zero, title: Text(tr(a)), trailing: Text('${c.activities.where((x) => x.area == a).length} activities')),
+      ListTile(contentPadding: EdgeInsets.zero, title: Text(tr('real_world')), trailing: Text('${c.guides.length} ideas')),
+      ListTile(contentPadding: EdgeInsets.zero, title: Text(tr('stories')), trailing: Text('${c.stories.length}')),
       const SizedBox(height: 12),
       OutlinedButton(onPressed: _verify, child: const Text('Check the content')),
       if (_result != null) Padding(padding: const EdgeInsets.only(top: 12), child: Text(_result!)),
@@ -847,7 +851,7 @@ class HelpPage extends StatelessWidget {
   static const _qa = [
     ('My child only wants one activity', 'That is fine. Repetition is part of learning. Offer something new when interest fades.'),
     ('Nothing happens when a piece is in another place', 'The materials show it themselves: a cylinder does not fit, a tower looks uneven. Wait a little before helping. The Watch button shows the first moves, then puts your child’s work back.'),
-    ('There is no voice', 'Check the volume in Voice and sound, then your device’s text-to-speech settings. Some devices need a Tamil or Hindi voice added.'),
+    ('There is no voice', 'Check the volume in Voice and sound, then your device’s text-to-speech settings. Some devices need a voice for your language added.'),
     ('How much time is right?', 'It depends on your child and your day. Short visits followed by the real-world idea work well. Follow your health professional’s advice on screens, especially for the youngest.'),
     ('Is this a Montessori programme?', 'It is inspired by Montessori principles. It does not replace a classroom, a trained teacher or physical materials, and it is not certified.'),
     ('Does it assess my child?', 'No. It keeps a plain record of choices. If you have a question about development, please speak with a professional who knows your child.'),

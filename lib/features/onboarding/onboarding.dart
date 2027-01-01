@@ -1,6 +1,7 @@
 import 'package:go_router/go_router.dart';
-import 'package:material_ui/material_ui.dart';
+import 'package:material_ui/material_ui.dart' hide Text;
 
+import '../../core/lang/words.dart';
 import '../../app/app.dart';
 import '../../app/state.dart';
 import '../../core/privacy/documents.dart';
@@ -10,7 +11,6 @@ import '../../shared/components/components.dart';
 
 const avatars = ['elephant', 'owl', 'butterfly', 'turtle', 'rabbit', 'peacock', 'fish', 'squirrel', 'tree', 'sunflower', 'boat', 'kite'];
 const ageGroups = ['2-3', '3-4', '4-6', '6-8'];
-const languages = {'en': 'English', 'ta': 'தமிழ்', 'hi': 'हिन्दी'};
 
 /// The mark on a plain page, then straight to where this family left off.
 class StartPage extends ConsumerStatefulWidget {
@@ -86,7 +86,7 @@ class ParentOnboarding extends ConsumerStatefulWidget {
 class _ParentOnboardingState extends ConsumerState<ParentOnboarding> {
   int _step = 0;
   final _name = TextEditingController();
-  String _avatar = 'elephant', _age = '3-4', _lang = 'en';
+  String _avatar = 'elephant', _age = '3-4', _lang = deviceLanguage();
   Access _access = const Access();
   bool _agree = false, _saving = false;
 
@@ -127,7 +127,7 @@ class _ParentOnboardingState extends ConsumerState<ParentOnboarding> {
       ],
       [
         h('Who will use it?'),
-        TextField(controller: _name, maxLength: 24, textCapitalization: TextCapitalization.words, autocorrect: false, decoration: const InputDecoration(labelText: 'A name to call them', helperText: 'A nickname is enough. No surname or birthday needed.', helperMaxLines: 2), onChanged: (_) => setState(() {})),
+        TextField(controller: _name, maxLength: 24, textCapitalization: TextCapitalization.words, autocorrect: false, decoration: InputDecoration(labelText: Words.tr('A name to call them'), helperText: Words.tr('A nickname is enough. No surname or birthday needed.'), helperMaxLines: 2), onChanged: (_) => setState(() {})),
         const SizedBox(height: 18),
         Text('Their picture', style: t.titleMedium),
         const SizedBox(height: 8),
@@ -195,7 +195,7 @@ class AvatarPicker extends StatelessWidget {
   final ValueChanged<String> onChanged;
   @override
   Widget build(BuildContext context) => Wrap(spacing: 8, runSpacing: 8, children: [
-        for (final a in avatars) FocusTap(label: a, selected: a == value, radius: 34, onTap: () => onChanged(a), child: Container(width: 68, height: 68, padding: const EdgeInsets.all(10), decoration: const BoxDecoration(color: Colors.white, shape: BoxShape.circle), child: ObjectImage(a))),
+        for (final a in avatars) FocusTap(label: Words.tr(a), selected: a == value, radius: 34, onTap: () => onChanged(a), child: Container(width: 68, height: 68, padding: const EdgeInsets.all(10), decoration: const BoxDecoration(color: Colors.white, shape: BoxShape.circle), child: ObjectImage(a))),
       ]);
 }
 
@@ -309,7 +309,7 @@ class WhoPage extends ConsumerWidget {
                       child: Column(children: [
                         Container(width: 120, height: 120, padding: const EdgeInsets.all(18), decoration: BoxDecoration(color: Colors.white, shape: BoxShape.circle, border: Border.all(color: LrColors.wood, width: 3)), child: ObjectImage(p.avatar)),
                         const SizedBox(height: 8),
-                        Text(p.nickname, maxLines: 2, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: Theme.of(context).textTheme.titleLarge),
+                        TypedText(p.nickname, maxLines: 2, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: Theme.of(context).textTheme.titleLarge),
                       ]),
                     ),
                   ),

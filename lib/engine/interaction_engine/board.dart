@@ -40,7 +40,7 @@ class BoardState extends ConsumerState<Board> {
     widget.controller.demo = _playDemo;
   }
 
-  String get _lang => ref.read(langProvider);
+  String get _lang => widget.spec.config['wordsLang'] as String? ?? ref.read(langProvider);
   String Function(String) get _tr => ref.read(trProvider);
 
   void _say(String s) => SemanticsService.sendAnnouncement(View.of(context), s, TextDirection.ltr);
@@ -142,7 +142,7 @@ class BoardState extends ConsumerState<Board> {
 
   @override
   Widget build(BuildContext context) {
-    final access = ref.watch(accessProvider), content = ref.watch(contentProvider), lang = ref.watch(langProvider), tr = ref.watch(trProvider);
+    final access = ref.watch(accessProvider), content = ref.watch(contentProvider), lang = widget.spec.config['wordsLang'] as String? ?? ref.watch<String>(langProvider), tr = ref.watch(trProvider);
     final still = access.still || MediaQuery.disableAnimationsOf(context);
     return LayoutBuilder(builder: (context, box) {
       final size = Size(box.maxWidth, box.maxHeight);

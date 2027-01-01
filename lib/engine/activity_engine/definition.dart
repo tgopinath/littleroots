@@ -1,3 +1,5 @@
+import '../../core/lang/words.dart' show Words;
+
 /// Text in every supported language, with English as the fallback.
 class Txt {
   const Txt(this.map);
@@ -7,7 +9,7 @@ class Txt {
         _ => const Txt({}),
       };
   final Map<String, String> map;
-  String call(String lang) => map[lang] ?? map['en'] ?? '';
+  String call(String lang) => map[lang] ?? (map['en'] == null ? '' : Words.of(lang, map['en']!));
 }
 
 class ContentException implements Exception {
@@ -72,6 +74,9 @@ class ActivityDefinition {
   final String? icon;
   final List<String>? langs;
   final List<String> objects, alternatives;
+
+  /// Letter and spelling work has its own words for English, Tamil and Hindi; other languages learn the English ones.
+  String wordsLang(String lang) => area == 'language' && (type == 'build' || config['byLang'] != null) && !const {'en', 'ta', 'hi'}.contains(lang) ? 'en' : lang;
 
   bool availableIn(String lang) => langs == null || langs!.contains(lang);
   (int, int) get ageRange {
